@@ -4,7 +4,6 @@
 
 |Rule ID|Rule Name|
 |----|----|
-|MATCH-S00325|[Greenbug Campaign Indicators](../rules/MATCH-S00325.md)|
 |LEGACY-S00108|[Legacy Threat Intel - Matched File Hash](../rules/LEGACY-S00108.md)|
 |MATCH-S00723|[Loadable Kernel Module Modifications](../rules/MATCH-S00723.md)|
 |MATCH-S00402|[Normalized Security Signal](../rules/MATCH-S00402.md)|

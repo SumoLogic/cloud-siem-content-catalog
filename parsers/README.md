@@ -99,6 +99,7 @@ The `type` listed lets you know if you can directly apply the parser to a collec
 |Parser|/Parsers/System/Druva/Druva Cyber Resilience|
 |Parser|/Parsers/System/Druva/Druva inSync Cloud|
 |Parser|/Parsers/System/Duo Security/Duo Multi-Factor Authentication|
+|Parser|/Parsers/System/Duo Security/Duo Unix Syslog|
 |Parser|/Parsers/System/ESET/ESET|
 |Parser|/Parsers/System/Egnyte/Egnyte DLP|
 |Parser|/Parsers/System/Exabeam/Exabeam Security Management Platform (SMP) Syslog|
