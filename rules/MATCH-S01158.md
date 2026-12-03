@@ -16,7 +16,9 @@ Passes through an endpoint/EDR behavioral detection from a security product and 
 |Prototype|False|
 |Tags||
 ## Vendors and Products
+- [CrowdStrike - Falcon](../products/840c72e0-4e47-41e7-9b93-31f55d12f07d.md)
 - [Sophos - Central](../products/e5a708c9-82be-4df9-8ea0-07cac95abf2a.md)
+- [Sophos - Endpoint](../products/6c0a9bbd-3d2c-4120-83f8-aa5e147c8c6b.md)
 
 
 ## Fields Used

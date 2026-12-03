@@ -45,6 +45,7 @@
 |MATCH-S01003|[Threat Intel - SHA1 Match](../rules/MATCH-S01003.md)|
 |MATCH-S00684|[Wget Passed to Script Execution Command](../rules/MATCH-S00684.md)|
 |MATCH-S00192|[Windows - System Network Configuration Discovery](../rules/MATCH-S00192.md)|
+|MATCH-S00179|[Windows Network Sniffing](../rules/MATCH-S00179.md)|
 |MATCH-S00880|[macOS - Entitlement Enumeration via Xattr](../rules/MATCH-S00880.md)|
 |MATCH-S00883|[macOS - Keychain Enumeration](../rules/MATCH-S00883.md)|
 |MATCH-S00885|[macOS - Screen Sharing Session Established](../rules/MATCH-S00885.md)|

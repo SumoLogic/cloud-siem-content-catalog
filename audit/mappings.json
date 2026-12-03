@@ -1437,8 +1437,8 @@
         "uid": "02f67142-6f39-48f1-b402-a030a61adf3d"
     },
     "0338075b-7696-4900-b7c7-e235e9163790": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -2776,8 +2776,8 @@
         "uid": "04efa63f-5ebc-4dd9-baa1-563b7534bcaa"
     },
     "05445189-0e1e-425a-8f2b-5d1f41e9546e": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -4325,8 +4325,8 @@
         "uid": "0973f1a0-7b57-4083-ad42-4f553c5c210d"
     },
     "09a000f5-0586-4ce4-b5d2-c7e99ea14650": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "commandLine": {
                 "value": "CommandLine"
@@ -5410,8 +5410,8 @@
         "uid": "0a778fe9-dceb-4495-8ada-cee3b708d3ba"
     },
     "0a95d5c8-db57-4a44-a55f-3359c7420329": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -6434,8 +6434,8 @@
         "uid": "0c7120d1-0adc-48c0-a824-526eac5c10e3"
     },
     "0c72a484-087d-4927-8700-efed8f6cd450": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "commandLine": {
                 "value": "event.CommandLine"
@@ -6541,8 +6541,8 @@
         "uid": "0c72a484-087d-4927-8700-efed8f6cd450"
     },
     "0d1e2f3a-4b5c-6d7e-8f9a-0b1c2d3e4f5a": {
-        "commit_message": "TLAB-2421 OpenAI and Claude Code mappers (#5915)",
-        "commit_origin_hash": "0dc7d128b4b7a05c44c0423fe2cd8df3184ba7bc",
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
         "field_mappings": {
             "action": {
                 "value": "type"
@@ -8168,8 +8168,8 @@
         "uid": "0f9ec20f-5fcb-46eb-941d-3f974415fe69"
     },
     "0ff9bf08-24c1-4f7f-b2f0-d522b1681035": {
-        "commit_message": "TLAB-1026 Align Duo Mappings",
-        "commit_origin_hash": "787bc19286d268ea6c6764c32a504edea7965099",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -8460,8 +8460,8 @@
         "uid": "10539af5-6147-406c-a8bf-fbdc5c1d5894"
     },
     "10696f30-7c13-4000-94d0-6a5dd69b229e": {
-        "commit_message": "TLAB-2661 Migrate Mappers for Data Protection Passthrough (#6020)",
-        "commit_origin_hash": "24d8f40064a4dfa2b33991d9c72cc8702ec45892",
+        "commit_message": "TLAB-2910: Add normalizedSeverity to Fortinet Traffic Logs mapper (#6069)",
+        "commit_origin_hash": "8a0b9109c0d45af9e7996902452b0567d9152d52",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -8557,6 +8557,56 @@
         "source": "jask",
         "uid": "109d3a8f-bea4-4901-a3b7-a9ed7c9a90bf"
     },
+    "10b6f6d0-6dea-4d80-a0b7-5e3f6d07f228": {
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
+        "field_mappings": {
+            "action": {
+                "value": "output.1.response.action_name"
+            },
+            "application": {
+                "value": "app_name"
+            },
+            "normalizedAction": {
+                "value": "access",
+                "value_type": "constant"
+            },
+            "resource": {
+                "value": "app_name"
+            },
+            "success": {
+                "lookup": {
+                    "false": "true",
+                    "true": "false"
+                },
+                "value": "output.1.response.result.isError",
+                "value_type": "lookup"
+            },
+            "user_userId": {
+                "value": "actor.user_id"
+            },
+            "user_username": {
+                "value": "actor.user_email"
+            }
+        },
+        "file_path": "mappings_schemav3/OpenAI_Audit.yaml",
+        "input": {
+            "event_id_pattern": "APP_LOG",
+            "log_format": "JSON",
+            "product": "OpenAI Audit",
+            "vendor": "OpenAI"
+        },
+        "name": "OpenAI Audit - ChatGPT Compliance APP_LOG",
+        "output": {
+            "product_guid": "7f8a9b0c-1d2e-3f4a-5b6c-7d8e9f0a1b2c",
+            "record_type": "Audit"
+        },
+        "skipped_values": [
+            "null"
+        ],
+        "source": "jask",
+        "uid": "10b6f6d0-6dea-4d80-a0b7-5e3f6d07f228"
+    },
     "10cc2415-7909-4610-a417-7e755696a0a5": {
         "commit_message": "Redundancy remediation: AWS CloudTrail device/srcDevice mappings (#5985)",
         "commit_origin_hash": "65fd6a31cc73975312ee70c8db9c328a9089158c",
@@ -8632,8 +8682,8 @@
         "uid": "10cc2415-7909-4610-a417-7e755696a0a5"
     },
     "10fa2f48-2f95-4346-b405-69cf961ada5c": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -9106,8 +9156,8 @@
         "uid": "117b79b3-599d-4eb4-b21e-296892d65482"
     },
     "11800600-93e2-4851-8e65-050dc4912da4": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "failed",
@@ -9277,8 +9327,8 @@
         "uid": "11a504e8-085d-489a-8792-2d36a63e0877"
     },
     "11acde72-ed1c-44e6-8fd5-61debaf06512": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "description": {
                 "value": "event.IncidentDescription"
@@ -9597,8 +9647,8 @@
         "uid": "11e05ff0-cf14-47d4-9e5f-ec702a3fd53e"
     },
     "11f44f6a-1313-479c-ba8e-d15b61c0da8c": {
-        "commit_message": "TLAB-1026 Align Duo Mappings",
-        "commit_origin_hash": "787bc19286d268ea6c6764c32a504edea7965099",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -9793,8 +9843,8 @@
         "uid": "12996e2b-9330-4984-9992-424e9942e617"
     },
     "12b6bde9-4919-446c-8794-cad266a53df4": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "description": {
                 "value": "cat"
@@ -10617,8 +10667,8 @@
         "uid": "1575f9bd-0d2f-4b82-b0d3-e157b27d1629"
     },
     "15a00a0f-405f-4b66-a905-32708fad63b2": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -11170,8 +11220,8 @@
         "uid": "1758b47a-933f-40f5-ae40-a591ecfd95ba"
     },
     "17691d16-0d8b-4579-9fd1-c262f95b1f67": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "application": {
                 "alternate_values": [
@@ -11920,6 +11970,42 @@
         "source": "jask",
         "uid": "180e8a5a-8184-4a84-a8fa-93b914738a86"
     },
+    "183b2b28-bea4-4cd6-80f4-e5819ac846d0": {
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
+        "field_mappings": {
+            "baseImage": {
+                "value": "syslog_process"
+            },
+            "description": {
+                "value": "description"
+            },
+            "device_hostname": {
+                "value": "syslog_hostname"
+            },
+            "pid": {
+                "value": "syslog_process_id"
+            }
+        },
+        "file_path": "mappings_schemav3/duo_mfa_custom_parser.yaml",
+        "input": {
+            "event_id_pattern": "login-duo-mfa-disabled",
+            "log_format": "JSON",
+            "product": "MFA",
+            "vendor": "Duo"
+        },
+        "name": "Duo Unix Syslog - Duo MFA Disabled",
+        "output": {
+            "product_guid": "acb7e80e-2b66-496c-ba2e-1e7c3933a98e",
+            "record_type": "Audit"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "183b2b28-bea4-4cd6-80f4-e5819ac846d0"
+    },
     "18615b96-a972-11ea-bb37-0242ac130002": {
         "commit_message": "TLAB-2716 added srcDevice_ip mapping for Microsoft Office 365 Teams E\u2026 (#6021)",
         "commit_origin_hash": "69ddf4c7f1c34a89755ca46d142d2c1d7e5697a6",
@@ -12127,10 +12213,13 @@
         "uid": "1887d1cc-3fdc-481d-8da0-1ee18d6ce863"
     },
     "18a1a332-3053-4c1c-8476-2851305db333": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "description": {
+                "alternate_values": [
+                    "event.Description"
+                ],
                 "value": "event.DetectDescription"
             },
             "device_hostname": {
@@ -12266,6 +12355,9 @@
                 "value_type": "constant"
             },
             "threat_signalName": {
+                "alternate_values": [
+                    "event.Description"
+                ],
                 "value": "event.DetectDescription"
             },
             "timestamp": {
@@ -12352,6 +12444,45 @@
         "source": "jask",
         "uid": "18dd949b-7496-42b3-aaa1-fde40bf7529c"
     },
+    "18e0034d-a935-47db-adfc-a1838094aeb0": {
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
+        "field_mappings": {
+            "action": {
+                "value": "event_type"
+            },
+            "normalizedAction": {
+                "value": "access",
+                "value_type": "constant"
+            },
+            "resource": {
+                "value": "event_details.name"
+            },
+            "user_userId": {
+                "value": "actor.user_id"
+            },
+            "user_username": {
+                "value": "actor.user_email"
+            }
+        },
+        "file_path": "mappings_schemav3/OpenAI_Audit.yaml",
+        "input": {
+            "event_id_pattern": "CODEX_LOG",
+            "log_format": "JSON",
+            "product": "OpenAI Audit",
+            "vendor": "OpenAI"
+        },
+        "name": "OpenAI Audit - ChatGPT Compliance CODEX_LOG",
+        "output": {
+            "product_guid": "7f8a9b0c-1d2e-3f4a-5b6c-7d8e9f0a1b2c",
+            "record_type": "Audit"
+        },
+        "skipped_values": [
+            "null"
+        ],
+        "source": "jask",
+        "uid": "18e0034d-a935-47db-adfc-a1838094aeb0"
+    },
     "18e28dec-adb4-43e5-a858-9890a5179518": {
         "commit_message": "updated cisco asa mapper (#5916)",
         "commit_origin_hash": "636addea166da578a6adfa68d2547b3ff3354aa7",
@@ -12430,8 +12561,8 @@
         "uid": "18e28dec-adb4-43e5-a858-9890a5179518"
     },
     "1915bd6c-193e-4a7d-b3fc-f947a55c9bd8": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -13162,8 +13293,8 @@
         "uid": "19ee4c98-7a2d-489f-a1c0-87e1ce33be53"
     },
     "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d": {
-        "commit_message": "TLAB-2421 OpenAI and Claude Code mappers (#5915)",
-        "commit_origin_hash": "0dc7d128b4b7a05c44c0423fe2cd8df3184ba7bc",
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
         "field_mappings": {
             "action": {
                 "value": "type"
@@ -13648,6 +13779,42 @@
         ],
         "source": "jask",
         "uid": "1ab2a0df-124e-40fa-99e9-321c714e5b49"
+    },
+    "1ac030c0-b523-416d-b9cc-fec591acd36b": {
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
+        "field_mappings": {
+            "normalizedAction": {
+                "value": "access",
+                "value_type": "constant"
+            },
+            "resource": {
+                "value": "conversation.project_name"
+            },
+            "user_userId": {
+                "value": "actor.user_id"
+            },
+            "user_username": {
+                "value": "actor.user_email"
+            }
+        },
+        "file_path": "mappings_schemav3/OpenAI_Audit.yaml",
+        "input": {
+            "event_id_pattern": "CONVERSATION_MESSAGE",
+            "log_format": "JSON",
+            "product": "OpenAI Audit",
+            "vendor": "OpenAI"
+        },
+        "name": "OpenAI Audit - ChatGPT Compliance CONVERSATION_MESSAGE",
+        "output": {
+            "product_guid": "7f8a9b0c-1d2e-3f4a-5b6c-7d8e9f0a1b2c",
+            "record_type": "Audit"
+        },
+        "skipped_values": [
+            "null"
+        ],
+        "source": "jask",
+        "uid": "1ac030c0-b523-416d-b9cc-fec591acd36b"
     },
     "1ad53d6b-ae53-4650-be9d-eb9a7000c3d8": {
         "commit_message": "TLAB-2831 Support Azure Firewall Resource Specific logs in mappers and deny rules (#6057)",
@@ -14517,8 +14684,8 @@
         "uid": "1c899000-0963-4a3a-8fb5-4225592620c5"
     },
     "1c8c9030-a393-47a5-8ebe-57d7d4c5e89c": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -14552,6 +14719,9 @@
             },
             "srcDevice_ip": {
                 "value": "source_ip"
+            },
+            "srcPort": {
+                "value": "source_port"
             },
             "success": {
                 "value": "false",
@@ -15341,8 +15511,8 @@
         "uid": "1d8b8a41-b782-49f1-b12a-273caf8eb092"
     },
     "1dc30c97-c2c7-46b9-9cfe-b0233b7c0122": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -15505,8 +15675,8 @@
         "uid": "1e0b4437-9d36-457f-8e9c-6786f976eb6b"
     },
     "1e0da72c-e50d-4ad7-8cdc-38e9fa8653bf": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -15547,8 +15717,8 @@
         "uid": "1e0da72c-e50d-4ad7-8cdc-38e9fa8653bf"
     },
     "1e2f3a4b-5c6d-7e8f-9a0b-1c2d3e4f5a6b": {
-        "commit_message": "TLAB-2421 OpenAI and Claude Code mappers (#5915)",
-        "commit_origin_hash": "0dc7d128b4b7a05c44c0423fe2cd8df3184ba7bc",
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
         "field_mappings": {
             "action": {
                 "value": "type"
@@ -15812,8 +15982,8 @@
         "uid": "1e8323bf-4332-493c-89b8-894c210406e1"
     },
     "1e9911a2-39d3-484a-8ce4-1e2b48759a60": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -16301,8 +16471,8 @@
         "uid": "1efb26dd-ffa2-4bb5-906d-72beccdbd006"
     },
     "1efb58a6-4d86-4678-a824-44a7c68d5972": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -17912,8 +18082,8 @@
         "uid": "2325f6db-aa0e-4435-8543-d8dbf4ab45a3"
     },
     "239e413b-5cd1-40fa-b775-e35b444856b5": {
-        "commit_message": "TLAB-2661 Migrate Mappers for Data Protection Passthrough (#6020)",
-        "commit_origin_hash": "24d8f40064a4dfa2b33991d9c72cc8702ec45892",
+        "commit_message": "TLAB-2910: Add normalizedSeverity to Fortinet Traffic Logs mapper (#6069)",
+        "commit_origin_hash": "8a0b9109c0d45af9e7996902452b0567d9152d52",
         "field_mappings": {
             "description": {
                 "alternate_values": [
@@ -19593,8 +19763,8 @@
         "uid": "262182dd-88f6-4818-9b6e-0e54b17339cb"
     },
     "26a98841-198e-4620-9063-f206185e0a09": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -20210,8 +20380,8 @@
         "uid": "27479c62-d71d-4ba4-9589-95860301ad0d"
     },
     "2771d5de-5a61-41fd-8b8e-b305f74a156b": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "description": {
                 "alternate_values": [
@@ -21800,8 +21970,8 @@
         "uid": "298f3884-a74a-4c65-a4e1-72d4c54bd13b"
     },
     "299982c4-2111-48fc-ab52-77bbdeef3670": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -22523,8 +22693,8 @@
         "uid": "2b2a6f91-1b25-402a-a53b-255da3cca21b"
     },
     "2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e": {
-        "commit_message": "TLAB-2421 OpenAI and Claude Code mappers (#5915)",
-        "commit_origin_hash": "0dc7d128b4b7a05c44c0423fe2cd8df3184ba7bc",
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
         "field_mappings": {
             "action": {
                 "value": "type"
@@ -25239,8 +25409,8 @@
         "uid": "2f0c6b60-73ed-4039-8e9f-8c1978043109"
     },
     "2f29fdf0-e3db-40e8-9302-b43c1257f692": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "device_hostname": {
                 "value": "event.HostNames.1"
@@ -25792,8 +25962,8 @@
         "uid": "2f81fa0d-bb46-41e7-b1bd-4cc6dd0ad02d"
     },
     "2f879e2d-56b8-4253-a257-a35c13b0e83f": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "action": {
                 "value": "metadata.eventType"
@@ -28602,8 +28772,8 @@
         "uid": "3755f978-b036-49fc-bfec-7634a59b32e4"
     },
     "378f66f3-6c78-420b-aa61-353c42b61f81": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "device_hostname": {
                 "value": "event.HostNames.1"
@@ -29421,8 +29591,8 @@
         "uid": "3859c1da-3644-410b-931e-2ee949d1917a"
     },
     "38a062b1-1308-4b5d-851e-e0f93e27c1c9": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "description": {
                 "value": "cat"
@@ -29654,8 +29824,8 @@
         "uid": "38eab1f4-619f-40c4-b64d-0f43a311d6ff"
     },
     "3952b643-4001-483e-bc06-8f8faf264262": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "commandLine": {
                 "value": "event.CommandLine"
@@ -30798,8 +30968,8 @@
         "uid": "3c28aea7-ad49-4215-a8c3-abff718499b4"
     },
     "3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f": {
-        "commit_message": "TLAB-2421 OpenAI and Claude Code mappers (#5915)",
-        "commit_origin_hash": "0dc7d128b4b7a05c44c0423fe2cd8df3184ba7bc",
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
         "field_mappings": {
             "action": {
                 "value": "type"
@@ -30908,8 +31078,8 @@
         "uid": "3cc9460f-900a-48af-a212-4895bfe771c2"
     },
     "3cdb4d00-34fb-43d2-af37-a9c0a3383e87": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -33224,8 +33394,8 @@
         "uid": "4059c1da-4644-510b-931e-7ee949d1918b"
     },
     "409d74ba-3084-4a5b-a840-50e3bd428867": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "device_ip": {
                 "value": "event.UserIp"
@@ -33622,8 +33792,8 @@
         "uid": "4185bef3-0a54-4333-8c12-e8964df47af5"
     },
     "41c336f4-b4b9-4cc4-b69c-5a8a1177881a": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -34582,8 +34752,8 @@
         "uid": "42e1a971-709d-4f4d-b0a4-259eb3ea71d9"
     },
     "4327be0d-8c60-4108-9a00-930ff3c4ad8f": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -35529,8 +35699,8 @@
         "uid": "46404344-3d7a-4fd8-a580-accf6180cceb"
     },
     "4657fddc-0a11-4335-bdb2-333eea742636": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -35562,6 +35732,9 @@
                 "value": "uid"
             },
             "user_username": {
+                "alternate_values": [
+                    "user"
+                ],
                 "value": "ruser"
             }
         },
@@ -38918,8 +39091,8 @@
         "uid": "4d3cad22-db35-4aa0-83ae-025d728e8a22"
     },
     "4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f9a": {
-        "commit_message": "TLAB-2421 OpenAI and Claude Code mappers (#5915)",
-        "commit_origin_hash": "0dc7d128b4b7a05c44c0423fe2cd8df3184ba7bc",
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
         "field_mappings": {
             "action": {
                 "value": "type"
@@ -40065,8 +40238,8 @@
         "uid": "4f80f379-392b-4a32-903d-2bcff2f23ba9"
     },
     "4ff0e496-8bf6-4e98-a910-f6daa953ce48": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -40811,8 +40984,8 @@
         "uid": "506a3fc0-cc66-498d-bb6d-76bba424a06c"
     },
     "507c98d0-cec1-4f82-889c-5a05d7872499": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -41756,8 +41929,8 @@
         "uid": "5255686b-8706-4164-9a46-7ddc63e0ca1b"
     },
     "5270a2c5-74ac-42d5-b2b5-1f654fdad84c": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -44466,8 +44639,8 @@
         "uid": "56a62901-a1bb-4c76-94e9-7efe95faab60"
     },
     "56b2b16c-822f-4965-ae32-4478e6be17cd": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -46361,8 +46534,8 @@
         "uid": "5a914e06-8972-11ea-bc55-0242ac130003"
     },
     "5ac00bf7-2a94-4c2f-a56a-da56c2fd0f3c": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "description": {
                 "value": "cat"
@@ -47555,8 +47728,8 @@
         "uid": "5dedf5cf-301b-4b19-a7c1-a3d6ab4a91c2"
     },
     "5e6f7a8b-9c0d-1e2f-3a4b-5c6d7e8f9a0b": {
-        "commit_message": "TLAB-2421 OpenAI and Claude Code mappers (#5915)",
-        "commit_origin_hash": "0dc7d128b4b7a05c44c0423fe2cd8df3184ba7bc",
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
         "field_mappings": {
             "action": {
                 "value": "type"
@@ -48402,8 +48575,8 @@
         "uid": "5fe30e9a-1b2c-11e9-ab14-d663bd873d93"
     },
     "5ffc7e47-55d8-48bf-9ead-b00358251f96": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -48685,8 +48858,8 @@
         "uid": "60ac2b11-6250-480d-8846-1019459a2102"
     },
     "60cf3214-eef8-4101-9221-29c14b2e82e4": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -49587,8 +49760,8 @@
         "uid": "6216f49a-14e7-4fc9-afc7-0a8163e4bde9"
     },
     "621c0480-bc2e-4086-8ef8-a74a3ae45c65": {
-        "commit_message": "TLAB-2661 Migrate Mappers for Data Protection Passthrough (#6020)",
-        "commit_origin_hash": "24d8f40064a4dfa2b33991d9c72cc8702ec45892",
+        "commit_message": "TLAB-2910: Add normalizedSeverity to Fortinet Traffic Logs mapper (#6069)",
+        "commit_origin_hash": "8a0b9109c0d45af9e7996902452b0567d9152d52",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -50032,8 +50205,8 @@
         "uid": "634432ec-9d62-4627-b094-ff8c916b5e7a"
     },
     "634b73f7-f5e1-4640-ab23-aa8973b78746": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -50462,8 +50635,8 @@
         "uid": "64022f8b-358e-4df9-a586-b01ccfcc80f3"
     },
     "640b4eb0-669a-46f4-9229-48c30c50e5ef": {
-        "commit_message": "TLAB-1026 Align Duo Mappings",
-        "commit_origin_hash": "787bc19286d268ea6c6764c32a504edea7965099",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -50714,8 +50887,8 @@
         "uid": "6425b13a-0242-4dba-ab72-002747e1aa05"
     },
     "6431c78b-caee-4363-a750-cb93fe2e7b6f": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "application": {
                 "value": "ssh_version"
@@ -51183,8 +51356,8 @@
         "uid": "665717e8-a975-11ea-bb37-0242ac130002"
     },
     "666e5ed8-1747-4101-9502-357bee9f18a6": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "application": {
                 "alternate_values": [
@@ -53714,8 +53887,8 @@
         "uid": "6b027e35-6ea1-42df-abce-a5696db220c9"
     },
     "6b8a3219-575f-4b34-b38b-751e75d26988": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "description": {
                 "value": "event.Description"
@@ -54867,8 +55040,8 @@
         "uid": "6ed532ed-67c9-446b-94c6-9f4ac491d337"
     },
     "6ed61359-fa7b-4b66-b7c3-6efaf2f32177": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -55101,8 +55274,8 @@
         "uid": "6f670471-baf3-44e8-901c-6ceb9dc43a69"
     },
     "6f7a8b9c-0d1e-2f3a-4b5c-6d7e8f9a0b1c": {
-        "commit_message": "TLAB-2421 OpenAI and Claude Code mappers (#5915)",
-        "commit_origin_hash": "0dc7d128b4b7a05c44c0423fe2cd8df3184ba7bc",
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
         "field_mappings": {
             "action": {
                 "value": "type"
@@ -55427,8 +55600,8 @@
         "uid": "703f7d62-a28f-4f57-8df7-684d6af19a1c"
     },
     "7043aa13-df3d-46fd-b76a-dd702f703782": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "description": {
                 "value": "cat"
@@ -55653,8 +55826,8 @@
         "uid": "70d1f8dc-fc03-4bff-8b50-45ba64d08c9f"
     },
     "711ac3ca-0a7b-4ca6-b6eb-063cec559efd": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -55695,8 +55868,8 @@
         "uid": "711ac3ca-0a7b-4ca6-b6eb-063cec559efd"
     },
     "71958300-7D31-4909-9448-4DF68E80B706": {
-        "commit_message": "TLAB-1026 Align Duo Mappings",
-        "commit_origin_hash": "787bc19286d268ea6c6764c32a504edea7965099",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "reason"
@@ -55903,8 +56076,8 @@
         "uid": "71a4e74c-d8b7-4148-b755-5298f5e1b49e"
     },
     "71b1afe4-0016-46f3-9f94-d6a979d8edc9": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "dhcp_type"
@@ -56921,8 +57094,8 @@
         "uid": "739227b7-d1f2-4b47-8046-24269aff4dd0"
     },
     "741bb8c4-00ee-4467-96aa-50285fd53dc3": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -58073,8 +58246,8 @@
         "uid": "76081f53-a146-4a95-9049-799d0cdd9385"
     },
     "76198bfe-5a42-491f-8865-eb6981dbe31f": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -59827,8 +60000,8 @@
         "uid": "7976fdf1-5b85-43c2-b7fd-1b942c7e0b36"
     },
     "79827cc5-ec48-4ca0-bf04-924fc5368c02": {
-        "commit_message": "TLAB-1026 Align Duo Mappings",
-        "commit_origin_hash": "787bc19286d268ea6c6764c32a504edea7965099",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -60785,8 +60958,8 @@
         "uid": "7a4c97d0-d490-4195-8f63-6e57b4c90860"
     },
     "7a8b9c0d-1e2f-3a4b-5c6d-7e8f9a0b1c2d": {
-        "commit_message": "TLAB-2421 OpenAI and Claude Code mappers (#5915)",
-        "commit_origin_hash": "0dc7d128b4b7a05c44c0423fe2cd8df3184ba7bc",
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
         "field_mappings": {
             "action": {
                 "value": "type"
@@ -62218,8 +62391,8 @@
         "uid": "8085710b-1333-4be1-a117-c15132bb95d6"
     },
     "80ac2dcc-a1d3-46a5-a9ae-bc4f9a1a2430": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -62449,8 +62622,8 @@
         "uid": "8103115b-d634-445c-bee6-8a80f30bbd56"
     },
     "810cafdb-8288-45a0-9ef7-d15cdc85307a": {
-        "commit_message": "TLAB-2661 Migrate Mappers for Data Protection Passthrough (#6020)",
-        "commit_origin_hash": "24d8f40064a4dfa2b33991d9c72cc8702ec45892",
+        "commit_message": "TLAB-2910: Add normalizedSeverity to Fortinet Traffic Logs mapper (#6069)",
+        "commit_origin_hash": "8a0b9109c0d45af9e7996902452b0567d9152d52",
         "field_mappings": {
             "description": {
                 "alternate_values": [
@@ -64373,8 +64546,8 @@
         "uid": "832a5b8f-a3b4-4289-8683-6c6a830221a3"
     },
     "833753fb-ce55-4311-bb7c-cca34e4d87c8": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -66341,8 +66514,8 @@
         "uid": "87a0ff13-c8bb-41de-a5e8-3853d0826c56"
     },
     "87af1bb9-faf1-4834-8ed9-598fe1c2035a": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -67897,9 +68070,59 @@
         "source": "jask",
         "uid": "8b24e666-49e0-4b49-9541-186cfe88ad0e"
     },
+    "8b865265-6000-4a20-afe7-23cdb1e84cb3": {
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
+        "field_mappings": {
+            "baseImage": {
+                "value": "syslog_process"
+            },
+            "commandLine": {
+                "value": "command"
+            },
+            "description": {
+                "value": "message"
+            },
+            "device_hostname": {
+                "value": "syslog_hostname"
+            },
+            "normalizedAction": {
+                "value": "execute",
+                "value_type": "constant"
+            },
+            "pid": {
+                "value": "syslog_process_id"
+            },
+            "success": {
+                "value": "false",
+                "value_type": "constant"
+            },
+            "user_username": {
+                "value": "user"
+            }
+        },
+        "file_path": "mappings_schemav3/linux_os_rsyslog.yaml",
+        "input": {
+            "event_id_pattern": "sudo-cmd-denied",
+            "log_format": "JSON",
+            "product": "Syslog",
+            "vendor": "Linux"
+        },
+        "name": "Linux OS Syslog - Process sudo - Command Denied",
+        "output": {
+            "product_guid": "0e20c932-d992-4bd4-b276-c15119ca5c0b",
+            "record_type": "EndpointProcess"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "8b865265-6000-4a20-afe7-23cdb1e84cb3"
+    },
     "8b9c0d1e-2f3a-4b5c-6d7e-8f9a0b1c2d3e": {
-        "commit_message": "TLAB-2421 OpenAI and Claude Code mappers (#5915)",
-        "commit_origin_hash": "0dc7d128b4b7a05c44c0423fe2cd8df3184ba7bc",
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
         "field_mappings": {
             "action": {
                 "value": "type"
@@ -68438,8 +68661,8 @@
         "uid": "8c80d8b8-7879-42cc-99ed-44ee11c1bcff"
     },
     "8cd5ce67-c75c-4935-bc03-c626fe50eaf7": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "action": {
                 "value": "event.OperationName"
@@ -71416,8 +71639,8 @@
         "uid": "928fa5c2-ceeb-4c1b-b41e-c5ed6f18b24f"
     },
     "92ad9200-083c-4c89-a3c1-5e63d3e2801f": {
-        "commit_message": "TLAB-2661 Migrate Mappers for Data Protection Passthrough (#6020)",
-        "commit_origin_hash": "24d8f40064a4dfa2b33991d9c72cc8702ec45892",
+        "commit_message": "TLAB-2910: Add normalizedSeverity to Fortinet Traffic Logs mapper (#6069)",
+        "commit_origin_hash": "8a0b9109c0d45af9e7996902452b0567d9152d52",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -71440,6 +71663,9 @@
                 "value": "name"
             },
             "device_hostname": {
+                "alternate_values": [
+                    "dvchost"
+                ],
                 "value": "devname"
             },
             "dstDevice_hostname": {
@@ -71480,6 +71706,23 @@
                     "6": "TCP"
                 },
                 "value": "proto",
+                "value_type": "lookup"
+            },
+            "normalizedSeverity": {
+                "lookup": {
+                    "alert": "9",
+                    "critical": "10",
+                    "debug": "0",
+                    "emergency": "10",
+                    "error": "7",
+                    "high": "8",
+                    "information": "0",
+                    "low": "1",
+                    "medium": "5",
+                    "notice": "2",
+                    "warning": "6"
+                },
+                "value": "FTNTFGTlevel",
                 "value_type": "lookup"
             },
             "packetsIn": {
@@ -73172,8 +73415,8 @@
         "uid": "94279d57-bf7d-479d-84af-786c8ff8890f"
     },
     "94551055-8949-4215-a7c0-88383f013ba7": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -73520,8 +73763,8 @@
         "uid": "949e6e12-ddd6-49e5-bdbe-cc63e1c9c5ed"
     },
     "94F238FF-AC1F-45CD-B6D2-9BAC76EB9717": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "application": {
                 "value": "deviceProcessName"
@@ -75453,6 +75696,77 @@
         "source": "jask",
         "uid": "99b1df16-9c03-4d47-8510-0f30b0a7527a"
     },
+    "99cd4643-db9d-45ef-bd46-9ad1633da1f2": {
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
+        "field_mappings": {
+            "action": {
+                "value": "action"
+            },
+            "file_basename": {
+                "value": "action_data.file_name"
+            },
+            "file_mimeType": {
+                "value": "action_data.mime_type"
+            },
+            "file_uid": {
+                "value": "action_data.file_id"
+            },
+            "http_userAgent": {
+                "value": "request_metadata.client_user_agent"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "DOWNLOAD_WORKSPACE_LOG_FILE": "access",
+                    "FILE_DOWNLOAD": "access"
+                },
+                "value": "action",
+                "value_type": "lookup"
+            },
+            "srcDevice_ip": {
+                "value": "request_metadata.client_ip"
+            },
+            "success": {
+                "lookup": {
+                    "BLOCKED": "false",
+                    "ERROR": "false",
+                    "FAILURE": "false",
+                    "SUCCESS": "true"
+                },
+                "value": "action_result",
+                "value_type": "lookup"
+            },
+            "user_role": {
+                "value": "action_privilege"
+            },
+            "user_userId": {
+                "alternate_values": [
+                    "actor.redacted_id"
+                ],
+                "value": "actor.user_id"
+            },
+            "user_username": {
+                "value": "actor.user_email"
+            }
+        },
+        "file_path": "mappings_schemav3/OpenAI_Audit.yaml",
+        "input": {
+            "event_id_pattern": "AUDIT_LOG",
+            "log_format": "JSON",
+            "product": "OpenAI Audit",
+            "vendor": "OpenAI"
+        },
+        "name": "OpenAI Audit - ChatGPT Compliance AUDIT_LOG",
+        "output": {
+            "product_guid": "7f8a9b0c-1d2e-3f4a-5b6c-7d8e9f0a1b2c",
+            "record_type": "Audit"
+        },
+        "skipped_values": [
+            "null"
+        ],
+        "source": "jask",
+        "uid": "99cd4643-db9d-45ef-bd46-9ad1633da1f2"
+    },
     "99cd6835-a726-4032-9406-a3358beba9a9": {
         "commit_message": "map commandLine",
         "commit_origin_hash": "f309294cd1b2b74e27c7ac6ab5aec4113a1e74a4",
@@ -75523,8 +75837,8 @@
         "uid": "99cd6835-a726-4032-9406-a3358beba9a9"
     },
     "99ef5972-d88b-4e04-bb1f-c20a43af5e44": {
-        "commit_message": "TLAB-2661 Migrate Mappers for Data Protection Passthrough (#6020)",
-        "commit_origin_hash": "24d8f40064a4dfa2b33991d9c72cc8702ec45892",
+        "commit_message": "TLAB-2910: Add normalizedSeverity to Fortinet Traffic Logs mapper (#6069)",
+        "commit_origin_hash": "8a0b9109c0d45af9e7996902452b0567d9152d52",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -76784,8 +77098,8 @@
         "uid": "9bhd6361-9d5c-43a9-9135-5b5e7eb5250f"
     },
     "9c0d1e2f-3a4b-5c6d-7e8f-9a0b1c2d3e4f": {
-        "commit_message": "TLAB-2421 OpenAI and Claude Code mappers (#5915)",
-        "commit_origin_hash": "0dc7d128b4b7a05c44c0423fe2cd8df3184ba7bc",
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
         "field_mappings": {
             "action": {
                 "value": "type"
@@ -77065,6 +77379,45 @@
         ],
         "source": "jask",
         "uid": "9d0e7856-d0b0-48d0-9719-67dd4fcff3be"
+    },
+    "9d1037a4-05df-4898-9341-a6b37cd26ce4": {
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
+        "field_mappings": {
+            "action": {
+                "value": "action"
+            },
+            "normalizedAction": {
+                "value": "access",
+                "value_type": "constant"
+            },
+            "resource": {
+                "value": "app_id"
+            },
+            "user_userId": {
+                "value": "actor.user_id"
+            },
+            "user_username": {
+                "value": "actor.user_email"
+            }
+        },
+        "file_path": "mappings_schemav3/OpenAI_Audit.yaml",
+        "input": {
+            "event_id_pattern": "APP_AUTH_LOG",
+            "log_format": "JSON",
+            "product": "OpenAI Audit",
+            "vendor": "OpenAI"
+        },
+        "name": "OpenAI Audit - ChatGPT Compliance APP_AUTH_LOG",
+        "output": {
+            "product_guid": "7f8a9b0c-1d2e-3f4a-5b6c-7d8e9f0a1b2c",
+            "record_type": "Audit"
+        },
+        "skipped_values": [
+            "null"
+        ],
+        "source": "jask",
+        "uid": "9d1037a4-05df-4898-9341-a6b37cd26ce4"
     },
     "9d5a9da6-718a-4f65-8f7a-04f3d5b5b369": {
         "commit_message": "TRIDENT-15760 Update McAfee Endpoint Security mapper",
@@ -78594,8 +78947,8 @@
         "uid": "C58BDBCA-F07D-4832-BEB2-FFA79727370F"
     },
     "D6ED923F-2647-4094-92E1-CCF66B3C0048": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "application": {
                 "value": "deviceProcessName"
@@ -79232,8 +79585,8 @@
         "uid": "a0388783-0a9b-4473-ba83-d9c8b2013170"
     },
     "a09cb576-bab2-4b0d-a9c9-7a7c46c48870": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "description": {
                 "alternate_values": [
@@ -79742,8 +80095,8 @@
         "uid": "a112519f-d29c-47cb-924e-a79c5207107b"
     },
     "a119686a-c0a6-44af-a36d-9d01d1aac496": {
-        "commit_message": "TLAB-2661 Migrate Mappers for Data Protection Passthrough (#6020)",
-        "commit_origin_hash": "24d8f40064a4dfa2b33991d9c72cc8702ec45892",
+        "commit_message": "TLAB-2910: Add normalizedSeverity to Fortinet Traffic Logs mapper (#6069)",
+        "commit_origin_hash": "8a0b9109c0d45af9e7996902452b0567d9152d52",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -80112,8 +80465,8 @@
         "uid": "a19223a3-568d-422c-94ec-c10b3c0fa112"
     },
     "a1c34f6a-62e0-45fc-80c8-7c8cbc97edb1": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "application": {
                 "value": "deviceProcessName"
@@ -80202,8 +80555,8 @@
         "uid": "a1eeb6c8-feec-4593-9cae-7858b56e12b7"
     },
     "a20fdb3d-2294-43b0-b10c-18fc9921b1d1": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "commandLine": {
                 "value": "event.CommandLine"
@@ -81353,8 +81706,8 @@
         "uid": "a3eda45f-4d17-400c-9edc-bedd3830d6bf"
     },
     "a43e92e8-1166-4378-a910-b1e102ca15e6": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -82293,8 +82646,8 @@
         "uid": "a555bb99-f419-4c52-980a-17c32e411c05"
     },
     "a5c692ba-49e1-4cd6-810c-f0ccd3174c75": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -83635,8 +83988,8 @@
         "uid": "aa0263c9-a102-492c-b614-67d9aaf98ac1"
     },
     "aa5386ab-8afd-4778-971d-88426f6c4099": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "application": {
                 "value": "event.ServiceName"
@@ -84850,8 +85203,8 @@
         "uid": "ac8586c6-9954-4c70-860e-99a6dbcb3fc8"
     },
     "ace70500-eed9-4628-a9a4-970e5e34e228": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -86713,8 +87066,8 @@
         "uid": "b21dd6bd-d73f-4e9d-aca7-d95f5fd6c93d"
     },
     "b23fe962-40b6-4cde-889e-475e5e7a4cb7": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "successful",
@@ -87094,8 +87447,8 @@
         "uid": "b2de8aea-eaf5-44af-a730-d1e24cd017a9"
     },
     "b2f5958-9e00-4e4c-bc8c-de811ddb883b": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "commandLine": {
                 "value": "event.CommandLine"
@@ -87668,8 +88021,8 @@
         "uid": "b3ff45ad-e402-43c0-8406-f44441c226f2"
     },
     "b3ff6b9d-d89d-43d7-b0cb-78b80974f449": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "Deny",
@@ -88492,8 +88845,8 @@
         "uid": "b58475cc-681c-479e-ae94-656eaafd333c"
     },
     "b593dc79-fab8-4a4d-82a9-3539980e98c1": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "accountId": {
                 "value": "event.CustomerId"
@@ -91016,8 +91369,8 @@
         "uid": "ba738d9c-9cc5-467e-9df2-c1b9815d7ae0"
     },
     "ba8ed131-b40b-47e1-8abf-70284e4d3d6e": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -91544,8 +91897,8 @@
         "uid": "bb6e0892-ed2c-42e6-b0a8-331eadf598fb"
     },
     "bb887bc2-37db-4232-ac1b-9aebe2d3fbeb": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -91645,8 +91998,8 @@
         "uid": "bbb4c160-56d1-4b0b-a331-fad241aa1d6c"
     },
     "bbc055a3-9be7-421c-a252-c8398cea9f10": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -92541,8 +92894,8 @@
         "uid": "c088e78a-ff9d-45c5-87c2-fd48f6248b9d"
     },
     "c0c6268a-28f8-4ae7-987a-4112b3b1d8f7": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "application": {
                 "value": "ServiceName"
@@ -92767,8 +93120,8 @@
         "uid": "c11a6f1b-73fd-42a8-a55f-b8fc2742fa21"
     },
     "c17b35e5-dc9d-4fd8-94e4-f49b29589288": {
-        "commit_message": "TLAB-2661 Migrate Mappers for Data Protection Passthrough (#6020)",
-        "commit_origin_hash": "24d8f40064a4dfa2b33991d9c72cc8702ec45892",
+        "commit_message": "TLAB-2910: Add normalizedSeverity to Fortinet Traffic Logs mapper (#6069)",
+        "commit_origin_hash": "8a0b9109c0d45af9e7996902452b0567d9152d52",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -93114,8 +93467,8 @@
         "uid": "c1f966d9-4a30-4e67-a5ba-9630545f757f"
     },
     "c26eb2a4-4b11-45a2-b3cf-173c1a12f5ab": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "application": {
                 "value": "deviceProcessName"
@@ -93754,8 +94107,8 @@
         "uid": "c389482c-8691-4320-bc52-d0110d759502"
     },
     "c39a7fae-d050-4212-9ec5-ca83e46dce78": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "status"
@@ -93945,8 +94298,8 @@
         "uid": "c3f3c9f3-90f5-4340-823f-7a133a278647"
     },
     "c3f3f58a-6eba-4260-a5fd-6e5cabe3fd85": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -95021,8 +95374,8 @@
         "uid": "c695fcf3-921f-48dd-b2c7-01548d87d153"
     },
     "c6a1be84-548a-4783-bca1-c905e6390970": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -95060,8 +95413,8 @@
         "uid": "c6a1be84-548a-4783-bca1-c905e6390970"
     },
     "c6f40cdd-1908-4826-95d8-d4c52186c4c0": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -95614,8 +95967,8 @@
         "uid": "c7dd12f4-713f-4f1d-9379-81ebc8e113be"
     },
     "c7ff617d-1bb8-4759-8b10-816e30a5dc32": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -96304,8 +96657,8 @@
         "uid": "ca8fb6f2-cace-4118-9a8c-da63ad06e420"
     },
     "ca9ac990-3a8e-4a4a-b1a5-0f6783234d70": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -96610,8 +96963,8 @@
         "uid": "cad70236-2cd3-4fac-b010-09d9df3077a8"
     },
     "cae40ab2-8857-470c-9bbb-9b87c103716b": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -96885,8 +97238,8 @@
         "uid": "cb996e17-3f10-477e-a9fb-1acbba2bd730"
     },
     "cb9dcfbd-d443-4111-ad08-7e7050518838": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -97214,8 +97567,8 @@
         "uid": "cc03f65d-a061-4a36-bd0d-8ac06ef6c2c3"
     },
     "cc421929-d647-4059-8ee5-916932ad4fe9": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -97757,8 +98110,8 @@
         "uid": "cd7583cc-cbcf-4a47-a444-72d87eafba46"
     },
     "cdcfad1e-409e-488e-b28b-18e48a2e81a6": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -98552,8 +98905,8 @@
         "uid": "cf87663f-bf57-49c2-b0a5-0e1c5e7f50fc"
     },
     "cf9b107b-e3cd-4cbc-859b-8b1cf7db00d8": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -99674,8 +100027,8 @@
         "uid": "d1490d35-9329-4892-bebc-18e4ef2a0e9b"
     },
     "d1c30f18-5659-47ca-a1ba-0adbf758d25a": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -101079,8 +101432,8 @@
         "uid": "d4c5da9c-c753-4c91-b749-c98a0ac24c53"
     },
     "d4d12cbf-66cd-4e9b-a42a-d0bc7c3a26b3": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "description": {
                 "value": "event.IncidentDescription"
@@ -101302,8 +101655,8 @@
         "uid": "d5920e42-6d98-41d1-833c-7d1e15e0a542"
     },
     "d5ac14fb-0ee6-4fe7-b8b5-ad6012387cc6": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -102860,8 +103213,8 @@
         "uid": "d990cdeb-7915-4019-8e5d-2e98e679d86c"
     },
     "d998bfa0-2b51-4f13-9070-05962bbc7351": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -103015,6 +103368,71 @@
         ],
         "source": "jask",
         "uid": "d9997795-5188-4f5b-b3cc-28b0d0a2a5c5"
+    },
+    "d9e77665-bbd0-4042-92f1-654601df98b7": {
+        "commit_message": "TLAB-2854 Add OpenAI Audit mappers for ChatGPT Compliance API events (#6067)",
+        "commit_origin_hash": "7e951d3a617de407c00581c1eaaac00335811553",
+        "field_mappings": {
+            "action": {
+                "value": "action_data.action"
+            },
+            "http_userAgent": {
+                "value": "request_metadata.client_user_agent"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "login_success": "logon",
+                    "logout_success": "logoff",
+                    "native_login_success": "logon",
+                    "token_issued": "logon"
+                },
+                "value": "action_data.action",
+                "value_type": "lookup"
+            },
+            "normalizedResource": {
+                "value": "account",
+                "value_type": "constant"
+            },
+            "srcDevice_ip": {
+                "value": "request_metadata.client_ip"
+            },
+            "success": {
+                "lookup": {
+                    "login_success": "true",
+                    "logout_success": "true",
+                    "native_login_success": "true",
+                    "token_issued": "true"
+                },
+                "value": "action_data.action",
+                "value_type": "lookup"
+            },
+            "user_role": {
+                "value": "action_data.role"
+            },
+            "user_userId": {
+                "value": "actor.user_id"
+            },
+            "user_username": {
+                "value": "actor.user_email"
+            }
+        },
+        "file_path": "mappings_schemav3/OpenAI_Audit.yaml",
+        "input": {
+            "event_id_pattern": "AUTH_LOG",
+            "log_format": "JSON",
+            "product": "OpenAI Audit",
+            "vendor": "OpenAI"
+        },
+        "name": "OpenAI Audit - ChatGPT Compliance AUTH_LOG",
+        "output": {
+            "product_guid": "7f8a9b0c-1d2e-3f4a-5b6c-7d8e9f0a1b2c",
+            "record_type": "Authentication"
+        },
+        "skipped_values": [
+            "null"
+        ],
+        "source": "jask",
+        "uid": "d9e77665-bbd0-4042-92f1-654601df98b7"
     },
     "d9fc58c2-6de7-46ff-a80f-9e717858e734": {
         "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
@@ -105422,6 +105840,52 @@
         "source": "jask",
         "uid": "de7762fb-9ec6-4f8f-a04c-1aa83098d63e"
     },
+    "de900e7b-41ef-42ea-9532-375517abd39f": {
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
+        "field_mappings": {
+            "baseImage": {
+                "value": "syslog_process"
+            },
+            "changeTarget": {
+                "value": "user"
+            },
+            "description": {
+                "value": "exit_code"
+            },
+            "device_hostname": {
+                "value": "syslog_hostname"
+            },
+            "pid": {
+                "value": "syslog_process_id"
+            },
+            "success": {
+                "value": "false",
+                "value_type": "constant"
+            },
+            "targetUser_username": {
+                "value": "user"
+            }
+        },
+        "file_path": "mappings_schemav3/linux_os_rsyslog.yaml",
+        "input": {
+            "event_id_pattern": "useradd-failed",
+            "log_format": "JSON",
+            "product": "Syslog",
+            "vendor": "Linux"
+        },
+        "name": "Linux OS Syslog - Process useradd - Add User Failed",
+        "output": {
+            "product_guid": "0e20c932-d992-4bd4-b276-c15119ca5c0b",
+            "record_type": "AuditChange"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "de900e7b-41ef-42ea-9532-375517abd39f"
+    },
     "deb1083f-6ea2-4ae8-b92a-d961035ed38b": {
         "commit_message": "TLAB-2280: Remove Redundant Mapping and Add New Field Mapping (#5880)",
         "commit_origin_hash": "fd895e4ef6e5010b4d09f314c2f82cc91e0f2675",
@@ -107042,6 +107506,62 @@
         "source": "jask",
         "uid": "e1757d10-b520-4bb9-8a74-cc83d4c3271f"
     },
+    "e1b1067a-20d7-4ae6-893d-c880394d1b12": {
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
+        "field_mappings": {
+            "baseImage": {
+                "value": "syslog_process"
+            },
+            "description": {
+                "value": "reason"
+            },
+            "device_hostname": {
+                "value": "syslog_hostname"
+            },
+            "normalizedAction": {
+                "value": "logon",
+                "value_type": "constant"
+            },
+            "pid": {
+                "value": "syslog_process_id"
+            },
+            "srcDevice_ip": {
+                "value": "source_ip"
+            },
+            "success": {
+                "lookup": {
+                    "Aborted": "false",
+                    "Failed": "false",
+                    "Skipped": "true",
+                    "Successful": "true"
+                },
+                "value": "outcome",
+                "value_type": "lookup"
+            },
+            "user_username": {
+                "value": "user"
+            }
+        },
+        "file_path": "mappings_schemav3/duo_mfa_custom_parser.yaml",
+        "input": {
+            "event_id_pattern": "login-duo-(Successful|Failed|Aborted|Skipped)",
+            "log_format": "JSON",
+            "product": "MFA",
+            "vendor": "Duo"
+        },
+        "name": "Duo Unix Syslog - Duo Login Outcome",
+        "output": {
+            "product_guid": "acb7e80e-2b66-496c-ba2e-1e7c3933a98e",
+            "record_type": "Authentication"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "e1b1067a-20d7-4ae6-893d-c880394d1b12"
+    },
     "e25a5e18-6d53-4301-a8d4-b8b2fb47983e": {
         "commit_message": "TLAB-2362 updated mapper for check point syslog (#5893)",
         "commit_origin_hash": "893481a7db43055517ce03d4b957bcc26b8cd6da",
@@ -107833,8 +108353,8 @@
         "uid": "e3f5b429-af48-4135-abf1-c3a32db01a14"
     },
     "e3f84313-4099-4c1f-97f1-700f73a76311": {
-        "commit_message": "TLAB-2661 Migrate Mappers for Data Protection Passthrough (#6020)",
-        "commit_origin_hash": "24d8f40064a4dfa2b33991d9c72cc8702ec45892",
+        "commit_message": "TLAB-2910: Add normalizedSeverity to Fortinet Traffic Logs mapper (#6069)",
+        "commit_origin_hash": "8a0b9109c0d45af9e7996902452b0567d9152d52",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -110617,8 +111137,8 @@
         "uid": "eab0642b-862f-4328-af33-e3b29893c41f"
     },
     "eab4df6a-a268-4c9d-9de9-39306124c64d": {
-        "commit_message": "TLAB-2661 Migrate Mappers for Data Protection Passthrough (#6020)",
-        "commit_origin_hash": "24d8f40064a4dfa2b33991d9c72cc8702ec45892",
+        "commit_message": "TLAB-2910: Add normalizedSeverity to Fortinet Traffic Logs mapper (#6069)",
+        "commit_origin_hash": "8a0b9109c0d45af9e7996902452b0567d9152d52",
         "field_mappings": {
             "action": {
                 "value": "action"
@@ -111205,8 +111725,8 @@
         "uid": "ebdfc811-612b-48ed-ab66-abc2ca8b9c89"
     },
     "ebe12b29-1f36-435a-b9bb-95bef42c4af2": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "description": {
                 "value": "message"
@@ -113119,8 +113639,8 @@
         "uid": "f0cd6009-d9c2-4b98-a5eb-72065d7ed306"
     },
     "f0d0e1bd-b54a-4bb8-b482-fa9eb32e37dc": {
-        "commit_message": "TRIDENT-19339: updated the mapper",
-        "commit_origin_hash": "423aa6c1beb66cd89d45e18be2c0f05ad7b3229c",
+        "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
+        "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
         "field_mappings": {
             "baseImage": {
                 "value": "syslog_process"
@@ -114113,8 +114633,8 @@
         "uid": "f3c88519-7172-480d-9311-8a82b1c47a93"
     },
     "f418724b-a188-4848-80e6-1a46b6c2c98a": {
-        "commit_message": "TLAB-2882 Add CrowdStrike CorrelationRuleDetectionSummaryEvent (CNC) mapper (#6064)",
-        "commit_origin_hash": "2282287050408fba0e1883f140177b161550ee01",
+        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
+        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
         "field_mappings": {
             "accountId": {
                 "value": "cid"
@@ -116394,8 +116914,8 @@
         "uid": "f95d4f87-7e41-42ae-be1f-6d8890d93508"
     },
     "f9b6ec33-d0b5-468a-a92c-a8c62a4bcca9": {
-        "commit_message": "TLAB-2661 Migrate Mappers for Data Protection Passthrough (#6020)",
-        "commit_origin_hash": "24d8f40064a4dfa2b33991d9c72cc8702ec45892",
+        "commit_message": "TLAB-2910: Add normalizedSeverity to Fortinet Traffic Logs mapper (#6069)",
+        "commit_origin_hash": "8a0b9109c0d45af9e7996902452b0567d9152d52",
         "field_mappings": {
             "action": {
                 "value": "action"
