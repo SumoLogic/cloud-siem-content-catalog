@@ -8,7 +8,6 @@
 |MATCH-S00269|[Clipboard Copied](../rules/MATCH-S00269.md)|
 |MATCH-S00348|[Curl Start Combination](../rules/MATCH-S00348.md)|
 |LEGACY-S00026|[DNS Lookup of High Entropy Domain](../rules/LEGACY-S00026.md)|
-|AGGREGATION-S00006|[Docker Enumeration Detected on Host](../rules/AGGREGATION-S00006.md)|
 |FIRST-S00028|[First Seen Common Windows Recon Commands From User](../rules/FIRST-S00028.md)|
 |FIRST-S00042|[First Seen Ioreg Usage from User](../rules/FIRST-S00042.md)|
 |FIRST-S00032|[First Seen Kubectl Command From User](../rules/FIRST-S00032.md)|
@@ -21,7 +20,6 @@
 |MATCH-S00702|[Keychain Credential Dumping](../rules/MATCH-S00702.md)|
 |MATCH-S00651|[Kubernetes CreateCronjob](../rules/MATCH-S00651.md)|
 |MATCH-S00652|[Kubernetes DeleteCronjob](../rules/MATCH-S00652.md)|
-|MATCH-S00650|[Kubernetes ListCronjobs](../rules/MATCH-S00650.md)|
 |MATCH-S00648|[Kubernetes ListSecrets](../rules/MATCH-S00648.md)|
 |MATCH-S00647|[Kubernetes Pod Deletion](../rules/MATCH-S00647.md)|
 |MATCH-S00837|[Kubernetes Secrets Enumeration via Kubectl](../rules/MATCH-S00837.md)|
@@ -30,7 +28,6 @@
 |MATCH-S00534|[MacOS - Re-Opened Applications](../rules/MATCH-S00534.md)|
 |MATCH-S00729|[MacOS Gatekeeper Bypass](../rules/MATCH-S00729.md)|
 |MATCH-S00402|[Normalized Security Signal](../rules/MATCH-S00402.md)|
-|MATCH-S00554|[Outbound IRC Traffic](../rules/MATCH-S00554.md)|
 |MATCH-S00683|[Overly Permissive Chmod Command](../rules/MATCH-S00683.md)|
 |MATCH-S00698|[PATH Set to Current Directory](../rules/MATCH-S00698.md)|
 |MATCH-S00887|[Port Forwarding Enabled via Visual Studio Code](../rules/MATCH-S00887.md)|
@@ -45,7 +42,6 @@
 |MATCH-S01003|[Threat Intel - SHA1 Match](../rules/MATCH-S01003.md)|
 |MATCH-S00684|[Wget Passed to Script Execution Command](../rules/MATCH-S00684.md)|
 |MATCH-S00192|[Windows - System Network Configuration Discovery](../rules/MATCH-S00192.md)|
-|MATCH-S00179|[Windows Network Sniffing](../rules/MATCH-S00179.md)|
 |MATCH-S00880|[macOS - Entitlement Enumeration via Xattr](../rules/MATCH-S00880.md)|
 |MATCH-S00883|[macOS - Keychain Enumeration](../rules/MATCH-S00883.md)|
 |MATCH-S00885|[macOS - Screen Sharing Session Established](../rules/MATCH-S00885.md)|

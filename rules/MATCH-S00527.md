@@ -24,7 +24,6 @@ The rule detects email files created outside the normal Outlook directory.
 - [Netskope - Security Cloud](../products/B3582ED2-1A0C-452D-9802-97433D143486.md)
 - [Proofpoint - Targeted Attack Protection](../products/de3d4b6b-36a3-4436-8bfc-0561ac95037e.md)
 - [Slack - Slack](../products/79da6240-7617-49c8-b130-96278579766e.md)
-- [Trend Micro - Control Manager](../products/bb75c481-648d-4953-80cf-1c8cbde8fbb8.md)
 
 
 ## Fields Used

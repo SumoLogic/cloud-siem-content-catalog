@@ -94,6 +94,7 @@ Below is a full list of Cloud SIEM vendors.
 |[Laurel](182b829a-46b7-4723-b9ef-7373900dc31b.md)|1|
 |[Libraesva](e8ac6d6d-eb75-4e7a-84cd-7156212ec048.md)|1|
 |[Linux](e5727c72-15dd-4cc8-ab4e-0b65ff196f10.md)|7|
+|[LiteLLM](01c04e68-7dfc-4e4e-a511-e1fdb98805c0.md)|1|
 |[Malwarebytes](2e08dea2-4048-4f0f-9af8-aa85881151ad.md)|1|
 |[ManageEngine](e6417fdd-1aa1-436e-a659-38d71e51599f.md)|1|
 |[McAfee](20dec895-f649-4959-9717-104fb68bb5b4.md)|18|

@@ -541,7 +541,9 @@ In cases where the log data has a source or destination context, there are situa
 |srcDevice_type|string|The instance, compute, or machine type which network traffic originated from. Typically used in cloud environments to describe computing specifications.|
 |srcDevice_uniqueId|string|The unique ID of the host which network traffic originated from. This field is frequently used by cloud providers to identify instances.|
 |srcPort|int|The port number which the network traffic originated from.|
-|success|boolean|True or false showing whether or not an action or event recorded in a log was successful. This field is either defined as a constant or based on a lookup in a mapping.|
+|success|boolean|True or false showing whether or not an action or event recorded in a log was successful. This field is either defined as a constant or based on a lookup in a mapping.
+
+Network traffic control events are an exception. For devices that allow or deny traffic, such as firewalls, proxies, and web application firewalls, success reflects whether the traffic was permitted to complete, not whether the device enforced its policy. Allowed traffic has success set to true and a normalizedAction of allow. Denied, blocked, dropped, or reset traffic has success set to false and a normalizedAction of deny. Downstream rules and content rely on this convention, so mappings for these sources must follow it.|
 |targetUser_accessId|string|The identifier of a programmatic credential belonging to the impacted or acted upon identity, such as an AWS IAM access key ID, an API key ID, or a service token ID.|
 |targetUser_authDomain|string|The authentication domain of a user which is subject to or is otherwise impacted by activity undertaken by another user. Such as the Active Directory domain to which a new user account being created belongs.|
 |targetUser_email|string|E-Mail address associated with the user which is subject to activity undertaken by another account. Such as an E-Mail address which was created for a new user account.|

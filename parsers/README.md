@@ -149,6 +149,7 @@ The `type` listed lets you know if you can directly apply the parser to a collec
 |Parser|/Parsers/System/Libraesva/Libraesva Email Security|
 |Parser|/Parsers/System/Linux/Linux OS Syslog|
 |Parser|/Parsers/System/Linux/Linux Sysmon XML|
+|Parser|/Parsers/System/LiteLLM/LiteLLM|
 |Parser|/Parsers/System/ManageEngine/ADAuditPlus Syslog|
 |Parser|/Parsers/System/McAfee/McAfee CEF|
 |Parser|/Parsers/System/McAfee/McAfee EPO XML|

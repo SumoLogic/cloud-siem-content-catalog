@@ -297,8 +297,7 @@
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24",
-            "b238758d-ade8-41d2-b32d-c99159e9fd74"
+            "a1225af5-e778-4068-a9a2-47da93d1ff24"
         ],
         "record_type_direct_ref": [],
         "rule_description": "",
@@ -379,7 +378,6 @@
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "b238758d-ade8-41d2-b32d-c99159e9fd74"
@@ -973,7 +971,6 @@
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "51278354-d6b5-4c8e-a8fd-8197df334e67",
             "54B36B3F-A63F-4BA4-9DE4-02DBF69A429F",
-            "5be5af82-c248-4c4c-a485-0571025f242c",
             "7205db83-88e8-4074-8288-136a6c493d69",
             "79da6240-7617-49c8-b130-96278579766e",
             "8276b520-fdeb-4f79-9f5d-67865818562b",
@@ -983,11 +980,9 @@
             "b0fe0dde-4e19-4712-957b-1ea7418c132e",
             "be4f7473-fe69-4311-8859-3561900060bf",
             "c3c1a4fc-10cc-4155-8a30-a3bb14fc9f31",
-            "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
             "d3606245-76d3-4173-a2fe-832c0e71b0f9",
             "d3ed003d-5ddd-4c7a-bea5-63eae6311833",
             "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
-            "ebb99eec-3585-4673-ac0f-676632a78305",
             "fe5a3e8b-8b6e-44c7-92a8-adfb20df5c75"
         ],
         "record_type_direct_ref": [
@@ -1736,9 +1731,7 @@
         "ordered": true,
         "pattern_type": "chain",
         "product_direct_ref": [],
-        "product_guids": [
-            "1ff7546c-cb36-4a24-87f7-89d2cecc5761"
-        ],
+        "product_guids": [],
         "record_type_direct_ref": [],
         "rule_description": "",
         "rule_source": "sumo",
@@ -2538,7 +2531,6 @@
         "pattern_type": "chain",
         "product_direct_ref": [],
         "product_guids": [
-            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "b238758d-ade8-41d2-b32d-c99159e9fd74"
         ],
         "record_type_direct_ref": [],
@@ -4343,8 +4335,7 @@
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "b238758d-ade8-41d2-b32d-c99159e9fd74",
-            "d3606245-76d3-4173-a2fe-832c0e71b0f9",
-            "ef42eb74-7444-4fee-b231-b4eb1e7c9660"
+            "d3606245-76d3-4173-a2fe-832c0e71b0f9"
         ],
         "record_type_direct_ref": [],
         "retention_window_size": 7776000000,
@@ -4414,7 +4405,6 @@
             "20b56f37-5fc0-485a-b5da-4010f9025b93",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "343b9323-d279-40d9-946f-809242e5cf98",
-            "34dd9c1e-ceec-4cba-8f5d-4776f680d785",
             "37C866BF-72E1-470A-9072-EDB908F56951",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
@@ -4919,7 +4909,6 @@
         "product_direct_ref": [],
         "product_guids": [
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "55ec1d4a-6985-4f04-8de5-f9812871fda2",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
             "a1225af5-e778-4068-a9a2-47da93d1ff24"
@@ -6039,7 +6028,6 @@
             "0b45ccba-20b4-41e4-973d-b50fd291944d",
             "0e20c932-d992-4bd4-b276-c15119ca5c0b",
             "153794da-09e8-48fe-b511-1306fbb94d07",
-            "1b7798df-963b-4582-a82b-b8176c3a6a22",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "23342262-740c-41b7-9b77-08267ae01612",
             "37a906de-5e9c-475e-881a-65a1d984f377",
@@ -6051,7 +6039,6 @@
             "54f01856-e973-4d7b-a3eb-95cc08ff44f5",
             "5be5af82-c248-4c4c-a485-0571025f242c",
             "5bfda3d2-03e7-4d9a-8072-c59430a131d7",
-            "724c9add-8cd9-4013-b9e1-a907b96da426",
             "79055042-52c8-4998-b201-bd2cd2dbca1f",
             "79da6240-7617-49c8-b130-96278579766e",
             "8276b520-fdeb-4f79-9f5d-67865818562b",
@@ -8645,7 +8632,6 @@
             "0fb003bc-8383-442f-8f3d-afcfbaefe617",
             "37C866BF-72E1-470A-9072-EDB908F56951",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
-            "6299d728-14f7-455e-85c5-ea8ec65a654a",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
             "9e0641a7-22ce-4ac8-8113-ee48b368ac3d",
             "B3582ED2-1A0C-452D-9802-97433D143486",
@@ -8923,7 +8909,6 @@
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "5ba50e74-3c05-4ea8-aeaf-5efde588c60f",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "a67d97fe-6e68-4cfb-9500-cfc5492da565",
             "c2503fcc-ef30-4e40-bb32-0bf47151b140",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
@@ -9921,7 +9906,6 @@
             "14aa46d3-0710-44b6-9ce3-0a6b8f36b076",
             "1768a42a-37e6-4a2b-aa42-314583f63e1b",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "34dd9c1e-ceec-4cba-8f5d-4776f680d785",
             "37C866BF-72E1-470A-9072-EDB908F56951",
             "43808f4c-15e9-480c-ab1a-38bdef3b6798",
             "54B36B3F-A63F-4BA4-9DE4-02DBF69A429F",
@@ -10788,11 +10772,9 @@
             "003d35b3-3ba8-4e93-8776-e5810b4e243e",
             "072b85a2-1765-45c2-911d-b0509880326e",
             "0fb003bc-8383-442f-8f3d-afcfbaefe617",
-            "2a678bcd-898e-43cd-ab3f-91feb0602a18",
             "37C866BF-72E1-470A-9072-EDB908F56951",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
-            "6802abc5-262a-4f1c-9d6f-45c847db5bc5",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
             "9e0641a7-22ce-4ac8-8113-ee48b368ac3d",
             "B3582ED2-1A0C-452D-9802-97433D143486",
@@ -11043,7 +11025,6 @@
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
-            "9e0641a7-22ce-4ac8-8113-ee48b368ac3d",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
             "da9e05a5-3fd3-46a7-a107-ae03c01e3f5a"
         ],
@@ -11128,8 +11109,6 @@
         "product_guids": [
             "072b85a2-1765-45c2-911d-b0509880326e",
             "37C866BF-72E1-470A-9072-EDB908F56951",
-            "6802abc5-262a-4f1c-9d6f-45c847db5bc5",
-            "c2503fcc-ef30-4e40-bb32-0bf47151b140",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad"
         ],
         "record_type_direct_ref": [],
@@ -13426,7 +13405,6 @@
         "product_guids": [
             "072b85a2-1765-45c2-911d-b0509880326e",
             "37C866BF-72E1-470A-9072-EDB908F56951",
-            "6299d728-14f7-455e-85c5-ea8ec65a654a",
             "c2503fcc-ef30-4e40-bb32-0bf47151b140"
         ],
         "record_type_direct_ref": [],
@@ -14741,7 +14719,6 @@
             "168afd8d-2893-4c74-95b1-a975d576ea56",
             "183c5127-6594-4d45-9bab-ce5f2df9e38b",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "2a678bcd-898e-43cd-ab3f-91feb0602a18",
             "2ca0adcf-7616-4474-8557-a3773515aa6d",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "34dd9c1e-ceec-4cba-8f5d-4776f680d785",
@@ -14876,8 +14853,7 @@
             "B3582ED2-1A0C-452D-9802-97433D143486",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "da9e05a5-3fd3-46a7-a107-ae03c01e3f5a",
-            "de3d4b6b-36a3-4436-8bfc-0561ac95037e",
-            "ef42eb74-7444-4fee-b231-b4eb1e7c9660"
+            "de3d4b6b-36a3-4436-8bfc-0561ac95037e"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -15184,7 +15160,6 @@
             "724c9add-8cd9-4013-b9e1-a907b96da426",
             "bf865cb5-0b26-4010-8b3c-5ae2d1f716d8",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
-            "da9e05a5-3fd3-46a7-a107-ae03c01e3f5a",
             "de3d4b6b-36a3-4436-8bfc-0561ac95037e"
         ],
         "record_type_direct_ref": [],
@@ -15981,9 +15956,7 @@
             "234ec2b5-4142-4837-bc78-95da8a2db81a",
             "2a236ab1-77d2-4867-a571-a1cfd64528e6",
             "2f2fbe08-ab8b-4626-81fd-eaa41b563c49",
-            "3382523e-2072-41bd-b50b-6b148957d0b0",
             "37C866BF-72E1-470A-9072-EDB908F56951",
-            "41f70c6e-18a9-462c-a04d-4edc7baead7a",
             "44f07c08-c2ad-4a95-a058-1d0737ff90db",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "51278354-d6b5-4c8e-a8fd-8197df334e67",
@@ -16444,7 +16417,6 @@
             "1ce88b4b-d90d-4d50-9a89-3abe83e8d5f8",
             "2a236ab1-77d2-4867-a571-a1cfd64528e6",
             "44f07c08-c2ad-4a95-a058-1d0737ff90db",
-            "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "51278354-d6b5-4c8e-a8fd-8197df334e67",
             "5bb9e0b3-8d57-4b10-8952-0b6ffe91b599",
             "6802abc5-262a-4f1c-9d6f-45c847db5bc5",
@@ -16452,7 +16424,6 @@
             "ae07663e-2c2c-4932-be5d-c9f985e95276",
             "afabb29d-e728-410f-b7c6-acfa9efbe1ed",
             "c2503fcc-ef30-4e40-bb32-0bf47151b140",
-            "d3ed003d-5ddd-4c7a-bea5-63eae6311833",
             "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
             "e90edc67-68d4-4d67-82f6-4524f94b59bb"
         ],
@@ -22076,8 +22047,7 @@
         "pattern_type": "templated_match",
         "product_direct_ref": [],
         "product_guids": [
-            "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3"
+            "1ff7546c-cb36-4a24-87f7-89d2cecc5761"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -22988,7 +22958,6 @@
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "a1225af5-e778-4068-a9a2-47da93d1ff24"
         ],
@@ -23364,8 +23333,7 @@
         "pattern_type": "templated_match",
         "product_direct_ref": [],
         "product_guids": [
-            "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3"
+            "1ff7546c-cb36-4a24-87f7-89d2cecc5761"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -24167,16 +24135,13 @@
         "product_guids": [
             "033624b0-218e-4dcb-b93f-0f1fb1806c56",
             "072b85a2-1765-45c2-911d-b0509880326e",
-            "0fb003bc-8383-442f-8f3d-afcfbaefe617",
             "1ce88b4b-d90d-4d50-9a89-3abe83e8d5f8",
             "234ec2b5-4142-4837-bc78-95da8a2db81a",
             "2a236ab1-77d2-4867-a571-a1cfd64528e6",
             "2f2fbe08-ab8b-4626-81fd-eaa41b563c49",
             "37C866BF-72E1-470A-9072-EDB908F56951",
-            "41f70c6e-18a9-462c-a04d-4edc7baead7a",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "51278354-d6b5-4c8e-a8fd-8197df334e67",
-            "57cec26c-f94e-4403-add4-dae2382b5c16",
             "59a3cd41-b6d2-4ab7-a0ff-6d5abd14ac43",
             "5ba50e74-3c05-4ea8-aeaf-5efde588c60f",
             "5bb9e0b3-8d57-4b10-8952-0b6ffe91b599",
@@ -27076,7 +27041,6 @@
         "product_direct_ref": [],
         "product_guids": [
             "033624b0-218e-4dcb-b93f-0f1fb1806c56",
-            "046b3623-69fe-409f-9e80-fd3ebef0654f",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
@@ -27085,8 +27049,7 @@
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "eabd9eed-b071-4773-ad07-706ea5b51b9c",
-            "ef42eb74-7444-4fee-b231-b4eb1e7c9660",
-            "f9cea291-9030-4e41-9836-6dd9274d6df4"
+            "ef42eb74-7444-4fee-b231-b4eb1e7c9660"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -27157,10 +27120,8 @@
         "product_direct_ref": [],
         "product_guids": [
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "840c72e0-4e47-41e7-9b93-31f55d12f07d",
-            "eabd9eed-b071-4773-ad07-706ea5b51b9c"
+            "840c72e0-4e47-41e7-9b93-31f55d12f07d"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -28547,7 +28508,6 @@
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "a1225af5-e778-4068-a9a2-47da93d1ff24"
         ],
         "record_type_direct_ref": [],
@@ -29176,8 +29136,7 @@
         "pattern_type": "templated_match",
         "product_direct_ref": [],
         "product_guids": [
-            "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "840c72e0-4e47-41e7-9b93-31f55d12f07d"
+            "1ff7546c-cb36-4a24-87f7-89d2cecc5761"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -29253,7 +29212,6 @@
         "pattern_type": "templated_match",
         "product_direct_ref": [],
         "product_guids": [
-            "0e20c932-d992-4bd4-b276-c15119ca5c0b",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
@@ -29261,8 +29219,7 @@
             "7f8a9b0c-1d2e-3f4a-5b6c-7d8e9f0a1b2c",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
-            "eabd9eed-b071-4773-ad07-706ea5b51b9c",
-            "f9cea291-9030-4e41-9836-6dd9274d6df4"
+            "eabd9eed-b071-4773-ad07-706ea5b51b9c"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -30604,7 +30561,6 @@
         "product_direct_ref": [],
         "product_guids": [
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "a1225af5-e778-4068-a9a2-47da93d1ff24"
         ],
@@ -31143,7 +31099,6 @@
             "8967aecc-ffb3-4cbe-a02e-258d1edca8d0",
             "B3582ED2-1A0C-452D-9802-97433D143486",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
-            "ae48ad1f-04e5-47c6-9892-25555e5f728b",
             "b26a9f95-4fe6-4eb4-aeeb-50fa20b395e7",
             "b2f99a76-0771-49bf-9a89-d3e69370806e",
             "b8956e27-b893-4518-85ff-20835710c3cf",
@@ -32704,7 +32659,6 @@
         "product_direct_ref": [],
         "product_guids": [
             "033624b0-218e-4dcb-b93f-0f1fb1806c56",
-            "046b3623-69fe-409f-9e80-fd3ebef0654f",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "41f70c6e-18a9-462c-a04d-4edc7baead7a",
@@ -32936,7 +32890,6 @@
         "product_direct_ref": [],
         "product_guids": [
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3"
         ],
         "record_type_direct_ref": [],
@@ -33179,7 +33132,6 @@
             "2b82e665-bdde-474a-ae29-4f0f76598556",
             "37C866BF-72E1-470A-9072-EDB908F56951",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
-            "5bb9e0b3-8d57-4b10-8952-0b6ffe91b599",
             "951a004d-54bf-441d-98e1-fcc6a032f475",
             "B3582ED2-1A0C-452D-9802-97433D143486",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
@@ -33708,8 +33660,7 @@
             "72a5ddec-abb9-41ff-a2da-6a58beff980c",
             "7f8a9b0c-1d2e-3f4a-5b6c-7d8e9f0a1b2c",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24",
-            "eabd9eed-b071-4773-ad07-706ea5b51b9c"
+            "a1225af5-e778-4068-a9a2-47da93d1ff24"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -33986,7 +33937,6 @@
         "product_direct_ref": [],
         "product_guids": [
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3"
         ],
         "record_type_direct_ref": [],
@@ -34307,7 +34257,6 @@
         "product_guids": [
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "a1225af5-e778-4068-a9a2-47da93d1ff24"
         ],
         "record_type_direct_ref": [],
@@ -36502,8 +36451,6 @@
         "product_guids": [
             "021d1ded-1c82-4663-bf5d-d6ed5170efa3",
             "0fb003bc-8383-442f-8f3d-afcfbaefe617",
-            "2a678bcd-898e-43cd-ab3f-91feb0602a18",
-            "2b82e665-bdde-474a-ae29-4f0f76598556",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
@@ -37232,7 +37179,6 @@
             "7eaa4c44-5b7f-4d9e-8c1c-c4105c2b7506",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
             "c91067a3-e972-4a73-ac14-75df12d49cc8",
-            "e5a708c9-82be-4df9-8ea0-07cac95abf2a",
             "eb2f69a8-8d13-447f-9859-1ad0979b4a24"
         ],
         "record_type_direct_ref": [],
@@ -37400,7 +37346,6 @@
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "60829f4a-7acb-47d1-ad23-8424fcf83dcb",
             "7eaa4c44-5b7f-4d9e-8c1c-c4105c2b7506",
-            "F362EA03-9BBB-4701-B2DF-5460C4A289CF",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
             "c91067a3-e972-4a73-ac14-75df12d49cc8",
             "eb2f69a8-8d13-447f-9859-1ad0979b4a24"
@@ -37935,7 +37880,6 @@
             "79da6240-7617-49c8-b130-96278579766e",
             "B3582ED2-1A0C-452D-9802-97433D143486",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
-            "bb75c481-648d-4953-80cf-1c8cbde8fbb8",
             "be4f7473-fe69-4311-8859-3561900060bf",
             "d3ed003d-5ddd-4c7a-bea5-63eae6311833",
             "de3d4b6b-36a3-4436-8bfc-0561ac95037e"
@@ -38093,8 +38037,7 @@
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "840c72e0-4e47-41e7-9b93-31f55d12f07d",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24"
+            "840c72e0-4e47-41e7-9b93-31f55d12f07d"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -38173,8 +38116,7 @@
         "product_direct_ref": [],
         "product_guids": [
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24"
+            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -39140,8 +39082,7 @@
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24",
-            "ef42eb74-7444-4fee-b231-b4eb1e7c9660"
+            "a1225af5-e778-4068-a9a2-47da93d1ff24"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -39764,8 +39705,7 @@
         "product_guids": [
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
-            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "840c72e0-4e47-41e7-9b93-31f55d12f07d"
+            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -39843,7 +39783,6 @@
             "1624169f-36c4-4309-8400-1409a171d00b",
             "2b82e665-bdde-474a-ae29-4f0f76598556",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
-            "3a82061c-2ca3-4289-9c9b-78756001aa38",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
@@ -39854,8 +39793,7 @@
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
             "cf2af9e8-bade-4f28-8bca-b30aa41baec4",
             "d3606245-76d3-4173-a2fe-832c0e71b0f9",
-            "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
-            "ef11c9cd-df72-42c6-81f5-70b91fd0f38a"
+            "dcc85cfc-a698-4d09-87de-f2c723f3ad07"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -39931,7 +39869,6 @@
         "product_guids": [
             "021d1ded-1c82-4663-bf5d-d6ed5170efa3",
             "072b85a2-1765-45c2-911d-b0509880326e",
-            "0e3d5c19-0a50-4ecf-b6f9-b1410d5dbb63",
             "0fb003bc-8383-442f-8f3d-afcfbaefe617",
             "146522A1-DC9A-40A5-A909-2EB3B665B1D1",
             "14aa46d3-0710-44b6-9ce3-0a6b8f36b076",
@@ -39944,10 +39881,8 @@
             "34dd9c1e-ceec-4cba-8f5d-4776f680d785",
             "37C866BF-72E1-470A-9072-EDB908F56951",
             "37a906de-5e9c-475e-881a-65a1d984f377",
-            "3a82061c-2ca3-4289-9c9b-78756001aa38",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
@@ -40042,8 +39977,6 @@
         "product_guids": [
             "021d1ded-1c82-4663-bf5d-d6ed5170efa3",
             "072b85a2-1765-45c2-911d-b0509880326e",
-            "0fb003bc-8383-442f-8f3d-afcfbaefe617",
-            "183c5127-6594-4d45-9bab-ce5f2df9e38b",
             "2a678bcd-898e-43cd-ab3f-91feb0602a18",
             "2b82e665-bdde-474a-ae29-4f0f76598556",
             "332856e9-3111-446f-8df7-e64694e4b9a1",
@@ -40056,7 +39989,6 @@
             "5ba50e74-3c05-4ea8-aeaf-5efde588c60f",
             "5be5af82-c248-4c4c-a485-0571025f242c",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
-            "8ad9c55c-1271-4e8a-a8ca-f1663051f4d1",
             "A17B3F3C-04F1-40C8-9497-3C499EB18A74",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "a67d97fe-6e68-4cfb-9500-cfc5492da565",
@@ -40440,7 +40372,6 @@
             "2b82e665-bdde-474a-ae29-4f0f76598556",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "37C866BF-72E1-470A-9072-EDB908F56951",
-            "3a82061c-2ca3-4289-9c9b-78756001aa38",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
             "B3582ED2-1A0C-452D-9802-97433D143486",
@@ -40575,7 +40506,6 @@
         "product_direct_ref": [],
         "product_guids": [
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
-            "724c9add-8cd9-4013-b9e1-a907b96da426",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad"
         ],
         "record_type_direct_ref": [],
@@ -41124,8 +41054,7 @@
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24",
-            "ef42eb74-7444-4fee-b231-b4eb1e7c9660"
+            "a1225af5-e778-4068-a9a2-47da93d1ff24"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -41403,8 +41332,7 @@
         "product_guids": [
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
-            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24"
+            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -42651,7 +42579,6 @@
             "1ce88b4b-d90d-4d50-9a89-3abe83e8d5f8",
             "2a236ab1-77d2-4867-a571-a1cfd64528e6",
             "44f07c08-c2ad-4a95-a058-1d0737ff90db",
-            "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "51278354-d6b5-4c8e-a8fd-8197df334e67",
             "5bb9e0b3-8d57-4b10-8952-0b6ffe91b599",
             "6802abc5-262a-4f1c-9d6f-45c847db5bc5",
@@ -42659,7 +42586,6 @@
             "ae07663e-2c2c-4932-be5d-c9f985e95276",
             "afabb29d-e728-410f-b7c6-acfa9efbe1ed",
             "c2503fcc-ef30-4e40-bb32-0bf47151b140",
-            "d3ed003d-5ddd-4c7a-bea5-63eae6311833",
             "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
             "e90edc67-68d4-4d67-82f6-4524f94b59bb"
         ],
@@ -46702,7 +46628,6 @@
             "0e20c932-d992-4bd4-b276-c15119ca5c0b",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "d6cb76d3-939e-4e02-b399-b15e0278c877"
         ],
@@ -46797,7 +46722,6 @@
         "product_guids": [
             "0e20c932-d992-4bd4-b276-c15119ca5c0b",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
             "a1225af5-e778-4068-a9a2-47da93d1ff24"
@@ -46894,8 +46818,7 @@
             "0e20c932-d992-4bd4-b276-c15119ca5c0b",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24"
+            "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -49493,7 +49416,6 @@
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "eabd9eed-b071-4773-ad07-706ea5b51b9c"
         ],
         "record_type_direct_ref": [],
@@ -49667,15 +49589,11 @@
             "0e20c932-d992-4bd4-b276-c15119ca5c0b",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
-            "55ec1d4a-6985-4f04-8de5-f9812871fda2",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "5be5af82-c248-4c4c-a485-0571025f242c",
             "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
-            "72a5ddec-abb9-41ff-a2da-6a58beff980c",
             "7f8a9b0c-1d2e-3f4a-5b6c-7d8e9f0a1b2c",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
-            "a1f79987-b765-4f6f-bfe5-d657baa35144",
             "b238758d-ade8-41d2-b32d-c99159e9fd74",
             "d6cb76d3-939e-4e02-b399-b15e0278c877",
             "eabd9eed-b071-4773-ad07-706ea5b51b9c",
@@ -49834,8 +49752,7 @@
         "product_guids": [
             "0e20c932-d992-4bd4-b276-c15119ca5c0b",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "840c72e0-4e47-41e7-9b93-31f55d12f07d",
-            "b238758d-ade8-41d2-b32d-c99159e9fd74"
+            "840c72e0-4e47-41e7-9b93-31f55d12f07d"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -49918,8 +49835,7 @@
         "product_direct_ref": [],
         "product_guids": [
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24"
+            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -51014,7 +50930,6 @@
         "product_guids": [
             "0e20c932-d992-4bd4-b276-c15119ca5c0b",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "3382523e-2072-41bd-b50b-6b148957d0b0",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d"
         ],
@@ -52450,8 +52365,7 @@
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "b238758d-ade8-41d2-b32d-c99159e9fd74",
             "d6cb76d3-939e-4e02-b399-b15e0278c877",
-            "eabd9eed-b071-4773-ad07-706ea5b51b9c",
-            "f3803323-e4d1-4098-96c6-12e5bf2ab1f5"
+            "eabd9eed-b071-4773-ad07-706ea5b51b9c"
         ],
         "record_type_direct_ref": [],
         "rule_description": "",
@@ -52824,7 +52738,6 @@
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
             "72a5ddec-abb9-41ff-a2da-6a58beff980c",
-            "7f8a9b0c-1d2e-3f4a-5b6c-7d8e9f0a1b2c",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "93e2d3d-fab1-4d61-845f-49bc1ae5bed9",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
@@ -53983,10 +53896,7 @@
             "5be5af82-c248-4c4c-a485-0571025f242c",
             "5e298fe7-088a-467a-b57f-d8558368621d",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24",
-            "b238758d-ade8-41d2-b32d-c99159e9fd74",
-            "eabd9eed-b071-4773-ad07-706ea5b51b9c",
-            "f3803323-e4d1-4098-96c6-12e5bf2ab1f5"
+            "a1225af5-e778-4068-a9a2-47da93d1ff24"
         ],
         "record_type_direct_ref": [],
         "rule_description": "",
@@ -55026,7 +54936,6 @@
         "product_direct_ref": [],
         "product_guids": [
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "3382523e-2072-41bd-b50b-6b148957d0b0",
             "a1225af5-e778-4068-a9a2-47da93d1ff24"
         ],
         "record_type_direct_ref": [],
@@ -56592,7 +56501,6 @@
             "59a3cd41-b6d2-4ab7-a0ff-6d5abd14ac43",
             "5bb9e0b3-8d57-4b10-8952-0b6ffe91b599",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
-            "6787d77a-1ee0-43d4-8ca0-96af8ee755bc",
             "6802abc5-262a-4f1c-9d6f-45c847db5bc5",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
             "9a28f2af-5526-414d-973b-c3fc7984b8a1",
@@ -58915,7 +58823,6 @@
             "033624b0-218e-4dcb-b93f-0f1fb1806c56",
             "0b45ccba-20b4-41e4-973d-b50fd291944d",
             "153794da-09e8-48fe-b511-1306fbb94d07",
-            "1b7798df-963b-4582-a82b-b8176c3a6a22",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "4a75a995-0e10-45fc-8b4d-7fcfc0e98e25",
@@ -60352,8 +60259,7 @@
             "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
             "de3d4b6b-36a3-4436-8bfc-0561ac95037e",
             "e2393771-bda2-414a-8661-0a57069287ad",
-            "e90edc67-68d4-4d67-82f6-4524f94b59bb",
-            "fca8785d-4823-4442-86b2-8acbaa176da4"
+            "e90edc67-68d4-4d67-82f6-4524f94b59bb"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -65305,7 +65211,6 @@
         "product_direct_ref": [],
         "product_guids": [
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "b238758d-ade8-41d2-b32d-c99159e9fd74"
         ],
         "record_type_direct_ref": [],
@@ -65383,7 +65288,6 @@
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
-            "a1f79987-b765-4f6f-bfe5-d657baa35144",
             "b238758d-ade8-41d2-b32d-c99159e9fd74"
         ],
         "record_type_direct_ref": [],
@@ -65444,7 +65348,6 @@
         "pattern_type": "templated_match",
         "product_direct_ref": [],
         "product_guids": [
-            "046b3623-69fe-409f-9e80-fd3ebef0654f",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "72a5ddec-abb9-41ff-a2da-6a58beff980c",
@@ -67729,7 +67632,6 @@
             "37C866BF-72E1-470A-9072-EDB908F56951",
             "54B36B3F-A63F-4BA4-9DE4-02DBF69A429F",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "72a5ddec-abb9-41ff-a2da-6a58beff980c",
             "79da6240-7617-49c8-b130-96278579766e",
             "7eaa4c44-5b7f-4d9e-8c1c-c4105c2b7506",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
@@ -68049,7 +67951,6 @@
             "37C866BF-72E1-470A-9072-EDB908F56951",
             "54B36B3F-A63F-4BA4-9DE4-02DBF69A429F",
             "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
-            "72a5ddec-abb9-41ff-a2da-6a58beff980c",
             "7eaa4c44-5b7f-4d9e-8c1c-c4105c2b7506",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "8967aecc-ffb3-4cbe-a02e-258d1edca8d0",
@@ -68169,7 +68070,6 @@
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
-            "72a5ddec-abb9-41ff-a2da-6a58beff980c",
             "7eaa4c44-5b7f-4d9e-8c1c-c4105c2b7506",
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "8967aecc-ffb3-4cbe-a02e-258d1edca8d0",
@@ -68452,7 +68352,6 @@
         "product_direct_ref": [],
         "product_guids": [
             "072b85a2-1765-45c2-911d-b0509880326e",
-            "2ca0adcf-7616-4474-8557-a3773515aa6d",
             "3382523e-2072-41bd-b50b-6b148957d0b0",
             "5c2cc0de-ca31-4ef0-bcfa-133fc8b387ad",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
@@ -68640,7 +68539,6 @@
         "product_direct_ref": [],
         "product_guids": [
             "072b85a2-1765-45c2-911d-b0509880326e",
-            "1ce88b4b-d90d-4d50-9a89-3abe83e8d5f8",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "5ba50e74-3c05-4ea8-aeaf-5efde588c60f",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
@@ -69023,10 +68921,8 @@
             "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "991a55cf-8c5a-49ba-ae72-6f64a002bacf",
             "9e0641a7-22ce-4ac8-8113-ee48b368ac3d",
-            "A17B3F3C-04F1-40C8-9497-3C499EB18A74",
             "B3582ED2-1A0C-452D-9802-97433D143486",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
-            "abe4975e-de65-4f82-8b35-e6ce392e165c",
             "af61d8a8-3eba-42fb-9f17-87443924f3f4",
             "bf865cb5-0b26-4010-8b3c-5ae2d1f716d8",
             "c07b5749-deda-4c7e-8e78-4a5dec1fcf4d",
@@ -69037,8 +68933,7 @@
             "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
             "de3d4b6b-36a3-4436-8bfc-0561ac95037e",
             "e3c8bd8b-6ed8-4332-944d-d0f5dfc462df",
-            "e90edc67-68d4-4d67-82f6-4524f94b59bb",
-            "ef42eb74-7444-4fee-b231-b4eb1e7c9660"
+            "e90edc67-68d4-4d67-82f6-4524f94b59bb"
         ],
         "record_type_direct_ref": [],
         "rule_description": null,
@@ -69134,10 +69029,8 @@
             "724c9add-8cd9-4013-b9e1-a907b96da426",
             "991a55cf-8c5a-49ba-ae72-6f64a002bacf",
             "9e0641a7-22ce-4ac8-8113-ee48b368ac3d",
-            "A17B3F3C-04F1-40C8-9497-3C499EB18A74",
             "B3582ED2-1A0C-452D-9802-97433D143486",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
-            "abe4975e-de65-4f82-8b35-e6ce392e165c",
             "af61d8a8-3eba-42fb-9f17-87443924f3f4",
             "bf865cb5-0b26-4010-8b3c-5ae2d1f716d8",
             "c07b5749-deda-4c7e-8e78-4a5dec1fcf4d",
@@ -69148,8 +69041,7 @@
             "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
             "de3d4b6b-36a3-4436-8bfc-0561ac95037e",
             "e3c8bd8b-6ed8-4332-944d-d0f5dfc462df",
-            "e90edc67-68d4-4d67-82f6-4524f94b59bb",
-            "ef42eb74-7444-4fee-b231-b4eb1e7c9660"
+            "e90edc67-68d4-4d67-82f6-4524f94b59bb"
         ],
         "record_type_direct_ref": [],
         "rule_description": null,
@@ -69269,12 +69161,10 @@
             "bf865cb5-0b26-4010-8b3c-5ae2d1f716d8",
             "c3c1a4fc-10cc-4155-8a30-a3bb14fc9f31",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
-            "d3ed003d-5ddd-4c7a-bea5-63eae6311833",
             "da9e05a5-3fd3-46a7-a107-ae03c01e3f5a",
             "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
             "de3d4b6b-36a3-4436-8bfc-0561ac95037e",
-            "e90edc67-68d4-4d67-82f6-4524f94b59bb",
-            "ef42eb74-7444-4fee-b231-b4eb1e7c9660"
+            "e90edc67-68d4-4d67-82f6-4524f94b59bb"
         ],
         "record_type_direct_ref": [],
         "rule_description": null,
@@ -69349,7 +69239,6 @@
             "0472f22e-e3fa-4c9f-a529-8355f671927e",
             "05bfaf47-5e21-4d5f-b724-98960a6fca8a",
             "0b45ccba-20b4-41e4-973d-b50fd291944d",
-            "0e20c932-d992-4bd4-b276-c15119ca5c0b",
             "153794da-09e8-48fe-b511-1306fbb94d07",
             "1b7798df-963b-4582-a82b-b8176c3a6a22",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
@@ -69371,7 +69260,6 @@
             "b0a0ae6d-dd5b-450c-9d68-36d6c61c67b0",
             "b0fe0dde-4e19-4712-957b-1ea7418c132e",
             "be4f7473-fe69-4311-8859-3561900060bf",
-            "c3954250-68a0-49c3-ab6a-ef0daa95ff90",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
             "d3606245-76d3-4173-a2fe-832c0e71b0f9",
             "d3ed003d-5ddd-4c7a-bea5-63eae6311833",
@@ -69454,7 +69342,6 @@
             "16c76d97-46c9-43f6-ba96-77d63085a4cf",
             "183c5127-6594-4d45-9bab-ce5f2df9e38b",
             "2b79254e-8017-4dbf-8e39-590132172a7d",
-            "3382523e-2072-41bd-b50b-6b148957d0b0",
             "51278354-d6b5-4c8e-a8fd-8197df334e67",
             "54B36B3F-A63F-4BA4-9DE4-02DBF69A429F",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
@@ -69531,7 +69418,6 @@
         "product_guids": [
             "183c5127-6594-4d45-9bab-ce5f2df9e38b",
             "332856e9-3111-446f-8df7-e64694e4b9a1",
-            "51278354-d6b5-4c8e-a8fd-8197df334e67",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214"
         ],
@@ -69797,9 +69683,7 @@
             "da9e05a5-3fd3-46a7-a107-ae03c01e3f5a",
             "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
             "e611250c-6b5f-4b40-b84b-329a1d5b391c",
-            "e90edc67-68d4-4d67-82f6-4524f94b59bb",
-            "ec98f4a8-f961-4e5b-ad7c-dc3c64301f47",
-            "ef11c9cd-df72-42c6-81f5-70b91fd0f38a"
+            "ec98f4a8-f961-4e5b-ad7c-dc3c64301f47"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -69916,7 +69800,6 @@
             "d3ed003d-5ddd-4c7a-bea5-63eae6311833",
             "d4a9e7ce-082e-4f41-891f-4c43e604c850",
             "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
-            "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
             "ede052db-d472-408f-949c-be642237ef3f",
             "fca8785d-4823-4442-86b2-8acbaa176da4"
         ],
@@ -70020,7 +69903,6 @@
             "168afd8d-2893-4c74-95b1-a975d576ea56",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
             "37C866BF-72E1-470A-9072-EDB908F56951",
-            "3a82061c-2ca3-4289-9c9b-78756001aa38",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
@@ -70033,7 +69915,6 @@
             "c2503fcc-ef30-4e40-bb32-0bf47151b140",
             "c3c1a4fc-10cc-4155-8a30-a3bb14fc9f31",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
-            "cc523ad6-7193-4de5-a254-d0243fca63f3",
             "cf2af9e8-bade-4f28-8bca-b30aa41baec4",
             "e2393771-bda2-414a-8661-0a57069287ad",
             "e90edc67-68d4-4d67-82f6-4524f94b59bb"
@@ -70135,7 +70016,6 @@
         "product_guids": [
             "021d1ded-1c82-4663-bf5d-d6ed5170efa3",
             "072b85a2-1765-45c2-911d-b0509880326e",
-            "183c5127-6594-4d45-9bab-ce5f2df9e38b",
             "2b82e665-bdde-474a-ae29-4f0f76598556",
             "332856e9-3111-446f-8df7-e64694e4b9a1",
             "41f70c6e-18a9-462c-a04d-4edc7baead7a",
@@ -70145,7 +70025,6 @@
             "5bb9e0b3-8d57-4b10-8952-0b6ffe91b599",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
-            "79da6240-7617-49c8-b130-96278579766e",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "a67d97fe-6e68-4cfb-9500-cfc5492da565",
             "be4f7473-fe69-4311-8859-3561900060bf",
@@ -70263,7 +70142,6 @@
             "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
-            "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "9e0641a7-22ce-4ac8-8113-ee48b368ac3d",
             "B3582ED2-1A0C-452D-9802-97433D143486",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
@@ -70272,7 +70150,6 @@
             "c2503fcc-ef30-4e40-bb32-0bf47151b140",
             "c3c1a4fc-10cc-4155-8a30-a3bb14fc9f31",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
-            "cc523ad6-7193-4de5-a254-d0243fca63f3",
             "cf2af9e8-bade-4f28-8bca-b30aa41baec4",
             "da9e05a5-3fd3-46a7-a107-ae03c01e3f5a",
             "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
@@ -71746,8 +71623,6 @@
         "pattern_type": "templated_match",
         "product_direct_ref": [],
         "product_guids": [
-            "6c0a9bbd-3d2c-4120-83f8-aa5e147c8c6b",
-            "840c72e0-4e47-41e7-9b93-31f55d12f07d",
             "e5a708c9-82be-4df9-8ea0-07cac95abf2a"
         ],
         "record_type_direct_ref": [],
@@ -72319,13 +72194,7 @@
         "pattern_type": "templated_match",
         "product_direct_ref": [],
         "product_guids": [
-            "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
-            "5ba50e74-3c05-4ea8-aeaf-5efde588c60f",
-            "6299d728-14f7-455e-85c5-ea8ec65a654a",
-            "B3582ED2-1A0C-452D-9802-97433D143486",
-            "af61d8a8-3eba-42fb-9f17-87443924f3f4",
-            "c2503fcc-ef30-4e40-bb32-0bf47151b140",
-            "e90edc67-68d4-4d67-82f6-4524f94b59bb"
+            "af61d8a8-3eba-42fb-9f17-87443924f3f4"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -72423,7 +72292,6 @@
             "54B36B3F-A63F-4BA4-9DE4-02DBF69A429F",
             "54f01856-e973-4d7b-a3eb-95cc08ff44f5",
             "5be5af82-c248-4c4c-a485-0571025f242c",
-            "5bfda3d2-03e7-4d9a-8072-c59430a131d7",
             "7205db83-88e8-4074-8288-136a6c493d69",
             "79da6240-7617-49c8-b130-96278579766e",
             "8276b520-fdeb-4f79-9f5d-67865818562b",
@@ -72439,7 +72307,6 @@
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
             "d3606245-76d3-4173-a2fe-832c0e71b0f9",
             "d3ed003d-5ddd-4c7a-bea5-63eae6311833",
-            "d7718485-f90e-4335-ae02-60a6001d4af4",
             "e43ba0e4-1e3f-40c6-8bca-cb06a656a40b",
             "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
             "ebb99eec-3585-4673-ac0f-676632a78305",
@@ -73054,8 +72921,7 @@
         "product_direct_ref": [],
         "product_guids": [
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3",
-            "f9cea291-9030-4e41-9836-6dd9274d6df4"
+            "569a3a44-c29f-492e-bcf4-5dc04e2ab0f3"
         ],
         "record_type_direct_ref": [],
         "retention_window_size": 7776000000,
@@ -73141,7 +73007,6 @@
             "5bb9e0b3-8d57-4b10-8952-0b6ffe91b599",
             "6299d728-14f7-455e-85c5-ea8ec65a654a",
             "6787d77a-1ee0-43d4-8ca0-96af8ee755bc",
-            "6802abc5-262a-4f1c-9d6f-45c847db5bc5",
             "724c9add-8cd9-4013-b9e1-a907b96da426",
             "991a55cf-8c5a-49ba-ae72-6f64a002bacf",
             "9a28f2af-5526-414d-973b-c3fc7984b8a1",
@@ -73153,11 +73018,9 @@
             "af61d8a8-3eba-42fb-9f17-87443924f3f4",
             "bf865cb5-0b26-4010-8b3c-5ae2d1f716d8",
             "c07b5749-deda-4c7e-8e78-4a5dec1fcf4d",
-            "c2503fcc-ef30-4e40-bb32-0bf47151b140",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
             "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
             "e90edc67-68d4-4d67-82f6-4524f94b59bb",
-            "ede052db-d472-408f-949c-be642237ef3f",
             "fca8785d-4823-4442-86b2-8acbaa176da4"
         ],
         "record_type_direct_ref": [],
@@ -74991,7 +74854,6 @@
             "0fb003bc-8383-442f-8f3d-afcfbaefe617",
             "2a678bcd-898e-43cd-ab3f-91feb0602a18",
             "37C866BF-72E1-470A-9072-EDB908F56951",
-            "3a82061c-2ca3-4289-9c9b-78756001aa38",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
             "57cec26c-f94e-4403-add4-dae2382b5c16",
             "59a3cd41-b6d2-4ab7-a0ff-6d5abd14ac43",
@@ -75211,8 +75073,6 @@
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "abe4975e-de65-4f82-8b35-e6ce392e165c",
             "af61d8a8-3eba-42fb-9f17-87443924f3f4",
-            "b32a58b9-8bfd-4b1d-8b68-91611fe5c37e",
-            "bf865cb5-0b26-4010-8b3c-5ae2d1f716d8",
             "c2503fcc-ef30-4e40-bb32-0bf47151b140",
             "c8301344-a2be-4203-8081-776bec73221f",
             "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
@@ -75393,7 +75253,6 @@
             "724c9add-8cd9-4013-b9e1-a907b96da426",
             "9a28f2af-5526-414d-973b-c3fc7984b8a1",
             "9e0641a7-22ce-4ac8-8113-ee48b368ac3d",
-            "a1225af5-e778-4068-a9a2-47da93d1ff24",
             "af61d8a8-3eba-42fb-9f17-87443924f3f4",
             "bf865cb5-0b26-4010-8b3c-5ae2d1f716d8",
             "c07b5749-deda-4c7e-8e78-4a5dec1fcf4d",
@@ -76957,7 +76816,6 @@
             "021d1ded-1c82-4663-bf5d-d6ed5170efa3",
             "072b85a2-1765-45c2-911d-b0509880326e",
             "0fb003bc-8383-442f-8f3d-afcfbaefe617",
-            "1624169f-36c4-4309-8400-1409a171d00b",
             "2a678bcd-898e-43cd-ab3f-91feb0602a18",
             "2b82e665-bdde-474a-ae29-4f0f76598556",
             "34dd9c1e-ceec-4cba-8f5d-4776f680d785",
@@ -77560,8 +77418,7 @@
             "be4f7473-fe69-4311-8859-3561900060bf",
             "c3c1a4fc-10cc-4155-8a30-a3bb14fc9f31",
             "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
-            "dcc85cfc-a698-4d09-87de-f2c723f3ad07",
-            "ef11c9cd-df72-42c6-81f5-70b91fd0f38a"
+            "dcc85cfc-a698-4d09-87de-f2c723f3ad07"
         ],
         "record_type_direct_ref": [],
         "rule_source": "sumo",
@@ -78336,7 +78193,6 @@
             "54B36B3F-A63F-4BA4-9DE4-02DBF69A429F",
             "54f01856-e973-4d7b-a3eb-95cc08ff44f5",
             "5be5af82-c248-4c4c-a485-0571025f242c",
-            "5bfda3d2-03e7-4d9a-8072-c59430a131d7",
             "7205db83-88e8-4074-8288-136a6c493d69",
             "79da6240-7617-49c8-b130-96278579766e",
             "8276b520-fdeb-4f79-9f5d-67865818562b",
@@ -78436,7 +78292,6 @@
             "0e20c932-d992-4bd4-b276-c15119ca5c0b",
             "1b7798df-963b-4582-a82b-b8176c3a6a22",
             "1ff7546c-cb36-4a24-87f7-89d2cecc5761",
-            "23342262-740c-41b7-9b77-08267ae01612",
             "37a906de-5e9c-475e-881a-65a1d984f377",
             "46c71698-9c21-4273-9561-94ff5af52edd",
             "46f5fa2c-1a62-4692-82ad-ed87800a0adb",
@@ -78444,8 +78299,6 @@
             "54B36B3F-A63F-4BA4-9DE4-02DBF69A429F",
             "54f01856-e973-4d7b-a3eb-95cc08ff44f5",
             "5be5af82-c248-4c4c-a485-0571025f242c",
-            "5bfda3d2-03e7-4d9a-8072-c59430a131d7",
-            "724c9add-8cd9-4013-b9e1-a907b96da426",
             "79da6240-7617-49c8-b130-96278579766e",
             "8276b520-fdeb-4f79-9f5d-67865818562b",
             "a1225af5-e778-4068-a9a2-47da93d1ff24",
@@ -78456,7 +78309,6 @@
             "b32a58b9-8bfd-4b1d-8b68-91611fe5c37e",
             "be4f7473-fe69-4311-8859-3561900060bf",
             "c3954250-68a0-49c3-ab6a-ef0daa95ff90",
-            "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
             "d3606245-76d3-4173-a2fe-832c0e71b0f9",
             "d3ed003d-5ddd-4c7a-bea5-63eae6311833",
             "e43ba0e4-1e3f-40c6-8bca-cb06a656a40b",
@@ -78553,7 +78405,6 @@
             "b0a0ae6d-dd5b-450c-9d68-36d6c61c67b0",
             "b0fe0dde-4e19-4712-957b-1ea7418c132e",
             "be4f7473-fe69-4311-8859-3561900060bf",
-            "c57e2c85-4fc1-4fb7-8fa1-dbc5235231ad",
             "d3606245-76d3-4173-a2fe-832c0e71b0f9",
             "d3ed003d-5ddd-4c7a-bea5-63eae6311833",
             "e43ba0e4-1e3f-40c6-8bca-cb06a656a40b",
