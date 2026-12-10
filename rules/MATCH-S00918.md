@@ -17,7 +17,6 @@ The Pluggable Authentication Module (PAM) in Linux allows system administrators 
 |Tags|_mitreAttackTactic:TA0007, _mitreAttackTechnique:T1201|
 ## Vendors and Products
 - [CrowdStrike - FDR](../products/569a3a44-c29f-492e-bcf4-5dc04e2ab0f3.md)
-- [CrowdStrike - Falcon](../products/840c72e0-4e47-41e7-9b93-31f55d12f07d.md)
 - [Linux - Sysmon for Linux](../products/b238758d-ade8-41d2-b32d-c99159e9fd74.md)
 
 

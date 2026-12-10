@@ -447,6 +447,81 @@
         "source": "jask",
         "uid": "00b5271f-3455-4dd5-b1e6-9cb7f2b8300f"
     },
+    "00c7d9d9-96b1-4fcb-9698-c840aaf5f493": {
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
+        "field_mappings": {
+            "accountId": {
+                "value": "metadata.customerIDString"
+            },
+            "action": {
+                "value": "event.Action"
+            },
+            "application": {
+                "value": "event.Category"
+            },
+            "description": {
+                "value": "event.Extensions.message"
+            },
+            "device_ip": {
+                "value": "event.ActorIP"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "twoFactorAuthenticate": "logon",
+                    "userAuthenticate": "logon"
+                },
+                "value": "event.Action",
+                "value_type": "lookup"
+            },
+            "sourceUid": {
+                "alternate_values": [
+                    "event.Extensions.trace_id"
+                ],
+                "value": "event.TraceID"
+            },
+            "success": {
+                "case_insensitive": true,
+                "lookup": {
+                    "failure": "false",
+                    "false": "false",
+                    "success": "true",
+                    "true": "true"
+                },
+                "value": "event.Extensions.success",
+                "value_type": "lookup"
+            },
+            "timestamp": {
+                "format": "epoch_ms",
+                "value": "metadata.eventCreationTime",
+                "value_type": "time"
+            },
+            "user_accessId": {
+                "value": "event.Extensions.APIClientID"
+            },
+            "user_userId": {
+                "value": "event.ActorID"
+            }
+        },
+        "file_path": "mappings_schemav3/crowdstrike.yaml",
+        "input": {
+            "event_id_pattern": "(?i)AuditLogV3Event-CrowdStrike Authentication-.*",
+            "log_format": "JSON",
+            "product": "Falcon Endpoint Protection",
+            "vendor": "CrowdStrike"
+        },
+        "name": "CrowdStrike Falcon - AuditLogV3Event - Authentication",
+        "output": {
+            "product_guid": "840c72e0-4e47-41e7-9b93-31f55d12f07d",
+            "record_type": "Authentication"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "00c7d9d9-96b1-4fcb-9698-c840aaf5f493"
+    },
     "00cd97a8-09ae-4277-b6b4-a439ed116d81": {
         "commit_message": "TLAB-2576 Claude Activity Log Mappings and Rules (#5978)",
         "commit_origin_hash": "7dcf4af3a82fa7cee50d6a375e66ee8e597fa5ef",
@@ -4325,8 +4400,8 @@
         "uid": "0973f1a0-7b57-4083-ad42-4f553c5c210d"
     },
     "09a000f5-0586-4ce4-b5d2-c7e99ea14650": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "commandLine": {
                 "value": "CommandLine"
@@ -6434,8 +6509,8 @@
         "uid": "0c7120d1-0adc-48c0-a824-526eac5c10e3"
     },
     "0c72a484-087d-4927-8700-efed8f6cd450": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "commandLine": {
                 "value": "event.CommandLine"
@@ -6753,8 +6828,8 @@
         "uid": "0d31d680-6a82-11ea-bc55-0242ac130003"
     },
     "0dd01f52-eb12-4b8f-adac-982d3a39aed5": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -7730,6 +7805,86 @@
         ],
         "source": "jask",
         "uid": "0ed0186f-d50b-4071-8b79-8c6c4d7bc3ba"
+    },
+    "0ed20161-b069-4ff1-b1c2-b0ccb2891f09": {
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
+        "field_mappings": {
+            "accountId": {
+                "value": "metadata.customerIDString"
+            },
+            "action": {
+                "value": "event.Action"
+            },
+            "application": {
+                "value": "event.Category"
+            },
+            "changeTarget": {
+                "value": "event.Extensions.name"
+            },
+            "changeType": {
+                "value": "event.Action"
+            },
+            "description": {
+                "value": "event.Extensions.message"
+            },
+            "device_ip": {
+                "value": "event.ActorIP"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "CreateAPIClient": "create"
+                },
+                "value": "event.Action",
+                "value_type": "lookup"
+            },
+            "sourceUid": {
+                "alternate_values": [
+                    "event.Extensions.trace_id"
+                ],
+                "value": "event.TraceID"
+            },
+            "success": {
+                "case_insensitive": true,
+                "lookup": {
+                    "failure": "false",
+                    "false": "false",
+                    "success": "true",
+                    "true": "true"
+                },
+                "value": "event.Extensions.success",
+                "value_type": "lookup"
+            },
+            "timestamp": {
+                "format": "epoch_ms",
+                "value": "metadata.eventCreationTime",
+                "value_type": "time"
+            },
+            "user_accessId": {
+                "value": "event.Extensions.APIClientID"
+            },
+            "user_userId": {
+                "value": "event.ActorID"
+            }
+        },
+        "file_path": "mappings_schemav3/crowdstrike.yaml",
+        "input": {
+            "event_id_pattern": "(?i)AuditLogV3Event-CrowdStrike API Client-.*",
+            "log_format": "JSON",
+            "product": "Falcon Endpoint Protection",
+            "vendor": "CrowdStrike"
+        },
+        "name": "CrowdStrike Falcon - AuditLogV3Event - API Client",
+        "output": {
+            "product_guid": "840c72e0-4e47-41e7-9b93-31f55d12f07d",
+            "record_type": "AuditChange"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "0ed20161-b069-4ff1-b1c2-b0ccb2891f09"
     },
     "0efb88b1-a2b5-46e6-bb3c-18c3cbf352b7": {
         "commit_message": "TLAB-2205:Modified Mapping for McAfee Web Gateway CSV (#5842)",
@@ -9327,8 +9482,8 @@
         "uid": "11a504e8-085d-489a-8792-2d36a63e0877"
     },
     "11acde72-ed1c-44e6-8fd5-61debaf06512": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "description": {
                 "value": "event.IncidentDescription"
@@ -9843,8 +9998,8 @@
         "uid": "12996e2b-9330-4984-9992-424e9942e617"
     },
     "12b6bde9-4919-446c-8794-cad266a53df4": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "description": {
                 "value": "cat"
@@ -12213,8 +12368,8 @@
         "uid": "1887d1cc-3fdc-481d-8da0-1ee18d6ce863"
     },
     "18a1a332-3053-4c1c-8476-2851305db333": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "description": {
                 "alternate_values": [
@@ -14304,8 +14459,8 @@
         "uid": "1b599982-ae69-4bd2-b459-9db5c091ff50"
     },
     "1b6d8957-eebd-4a76-8bf5-0a9ed6214b1f": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -19762,6 +19917,75 @@
         "source": "jask",
         "uid": "262182dd-88f6-4818-9b6e-0e54b17339cb"
     },
+    "265e20c5-e870-4e02-abc0-6f4ff3e69f78": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "value": "events.name"
+            },
+            "application": {
+                "value": "id.applicationName"
+            },
+            "description": {
+                "alternate_values": [
+                    "events.type"
+                ],
+                "value": "event.parameters.JUSTIFICATION"
+            },
+            "normalizedAction": {
+                "value": "access",
+                "value_type": "constant"
+            },
+            "resource": {
+                "value": "event.parameters.APPLICATION_NAME_OF_TARGET_DATA"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_ip": {
+                "value": "ipAddress"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "value": "actor.email"
+            },
+            "user_userId": {
+                "value": "actor.profileId"
+            },
+            "user_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "actor.email",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "admin_data_action-AUDIT_LOGGING-SENSITIVE_AUDIT_EVENTS_ACCESSED",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - admin_data_action - sensitive audit events accessed",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "AuditResourceAccess"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "265e20c5-e870-4e02-abc0-6f4ff3e69f78"
+    },
     "26a98841-198e-4620-9063-f206185e0a09": {
         "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
         "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
@@ -20380,8 +20604,8 @@
         "uid": "27479c62-d71d-4ba4-9589-95860301ad0d"
     },
     "2771d5de-5a61-41fd-8b8e-b305f74a156b": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "description": {
                 "alternate_values": [
@@ -25369,6 +25593,130 @@
         "source": "jask",
         "uid": "2ecc7450-a90e-4d5b-965f-d42cca8dbd4b"
     },
+    "2edc9b27-ab03-4875-99d9-92a0a17b884a": {
+        "commit_message": "TLAB-2907: Add LiteLLM mappers and vendor/product (#6075)",
+        "commit_origin_hash": "cdb238005012742b0b8051f5a3667a3b958ac246",
+        "field_mappings": {
+            "accountId": {
+                "alternate_values": [
+                    "metadata.user_api_key_org_id"
+                ],
+                "value": "metadata.user_api_key_team_id"
+            },
+            "action": {
+                "value": "call_type"
+            },
+            "application": {
+                "value": "custom_llm_provider"
+            },
+            "cause": {
+                "value": "error_information.error_class"
+            },
+            "dstDevice_hostname": {
+                "value": "api_base_host"
+            },
+            "errorCode": {
+                "value": "error_information.error_code"
+            },
+            "errorText": {
+                "alternate_values": [
+                    "error_str"
+                ],
+                "value": "error_information.error_message"
+            },
+            "http_url": {
+                "value": "metadata.user_api_key_request_route"
+            },
+            "http_userAgent": {
+                "alternate_values": [
+                    "metadata.user_agent"
+                ],
+                "value": "user_agent"
+            },
+            "normalizedAction": {
+                "value": "access",
+                "value_type": "constant"
+            },
+            "normalizedResource": {
+                "value": "service",
+                "value_type": "constant"
+            },
+            "resource": {
+                "alternate_values": [
+                    "model",
+                    "api_base_model"
+                ],
+                "value": "model_group"
+            },
+            "sessionId": {
+                "alternate_values": [
+                    "metadata.requester_metadata.user_id.session_id",
+                    "claude_code_session_id"
+                ],
+                "value": "session_id"
+            },
+            "sourceUid": {
+                "value": "litellm_call_id"
+            },
+            "srcDevice_ip": {
+                "alternate_values": [
+                    "metadata.requester_ip_address"
+                ],
+                "value": "requester_ip_address"
+            },
+            "srcDevice_uniqueId": {
+                "value": "metadata.requester_metadata.user_id.device_id"
+            },
+            "success": {
+                "lookup": {
+                    "failure": "false",
+                    "success": "true"
+                },
+                "value": "status",
+                "value_type": "lookup"
+            },
+            "user_accessId": {
+                "value": "metadata.user_api_key_hash"
+            },
+            "user_email": {
+                "value": "metadata.user_api_key_user_email"
+            },
+            "user_userId": {
+                "alternate_values": [
+                    "end_user"
+                ],
+                "value": "metadata.user_api_key_user_id"
+            },
+            "user_username": {
+                "alternate_values": [
+                    "metadata.user_api_key_user_id",
+                    "end_user",
+                    "metadata.user_api_key_alias"
+                ],
+                "value": "metadata.user_api_key_user_email"
+            }
+        },
+        "file_path": "mappings_schemav3/LiteLLM.yaml",
+        "input": {
+            "event_id_pattern": "_default_",
+            "log_format": "JSON",
+            "product": "LiteLLM",
+            "vendor": "LiteLLM"
+        },
+        "name": "LiteLLM - Catch All",
+        "output": {
+            "product_guid": "e0b3063f-f1ab-46ae-b6d3-7ea63203d942",
+            "record_type": "Audit"
+        },
+        "skipped_values": [
+            "null",
+            "",
+            "litellm-internal-health-check",
+            "default_user_id"
+        ],
+        "source": "jask",
+        "uid": "2edc9b27-ab03-4875-99d9-92a0a17b884a"
+    },
     "2f0c6b60-73ed-4039-8e9f-8c1978043109": {
         "commit_message": "TRIDENT-14051 Update mappers to use _default_",
         "commit_origin_hash": "46fe8bfb2159d2b1bc49dd2d481af2c41d0fdf1d",
@@ -25409,8 +25757,8 @@
         "uid": "2f0c6b60-73ed-4039-8e9f-8c1978043109"
     },
     "2f29fdf0-e3db-40e8-9302-b43c1257f692": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "device_hostname": {
                 "value": "event.HostNames.1"
@@ -25765,8 +26113,8 @@
         "uid": "2f571b80-eaf0-4ecd-a5a6-196e53c72631"
     },
     "2f5e6a58-1682-47fc-98b0-2f706e9ff881": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -25962,8 +26310,8 @@
         "uid": "2f81fa0d-bb46-41e7-b1bd-4cc6dd0ad02d"
     },
     "2f879e2d-56b8-4253-a257-a35c13b0e83f": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "action": {
                 "value": "metadata.eventType"
@@ -28227,8 +28575,8 @@
         "uid": "34c70db0-5157-4b89-af29-e36fc1b7c579"
     },
     "34e51720-23f4-4a86-86c2-ba121ffa0fae": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -28704,8 +29052,8 @@
         "uid": "375235d2-689f-4a3c-9faf-2c32ecb875d1"
     },
     "3755f978-b036-49fc-bfec-7634a59b32e4": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -28772,8 +29120,8 @@
         "uid": "3755f978-b036-49fc-bfec-7634a59b32e4"
     },
     "378f66f3-6c78-420b-aa61-353c42b61f81": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "device_hostname": {
                 "value": "event.HostNames.1"
@@ -29591,8 +29939,8 @@
         "uid": "3859c1da-3644-410b-931e-2ee949d1917a"
     },
     "38a062b1-1308-4b5d-851e-e0f93e27c1c9": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "description": {
                 "value": "cat"
@@ -29824,8 +30172,8 @@
         "uid": "38eab1f4-619f-40c4-b64d-0f43a311d6ff"
     },
     "3952b643-4001-483e-bc06-8f8faf264262": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "commandLine": {
                 "value": "event.CommandLine"
@@ -32000,8 +32348,8 @@
         "uid": "3e30d704-857e-4652-96e7-1b3b6152481f"
     },
     "3e425ff8-fd24-42ac-9542-e6c6bf84e76d": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -32271,6 +32619,100 @@
         ],
         "source": "jask",
         "uid": "3ea5de14-81e4-49cd-860b-98f4e93cb315"
+    },
+    "3ecc8ca7-0d9f-44d7-9566-d7f4332b0537": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "alternate_values": [
+                    "events.name"
+                ],
+                "value": "event.parameters.EXTENSION_ACTION"
+            },
+            "application": {
+                "alternate_values": [
+                    "id.applicationName"
+                ],
+                "value": "event.parameters.APP_NAME"
+            },
+            "description": {
+                "value": "events.name"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "INSTALL": "install",
+                    "UNINSTALL": "uninstall",
+                    "UPDATE": "change"
+                },
+                "value": "event.parameters.EXTENSION_ACTION",
+                "value_type": "lookup"
+            },
+            "resource": {
+                "value": "event.parameters.APP_ID"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_hostname": {
+                "value": "event.parameters.DEVICE_NAME"
+            },
+            "srcDevice_ip": {
+                "alternate_values": [
+                    "ipAddress"
+                ],
+                "value": "event.parameters.LOCAL_IP"
+            },
+            "srcDevice_osName": {
+                "value": "event.parameters.DEVICE_PLATFORM"
+            },
+            "srcDevice_uniqueId": {
+                "value": "event.parameters.DIRECTORY_DEVICE_ID"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "alternate_values": [
+                    "event.parameters.DEVICE_USER",
+                    "actor.email"
+                ],
+                "value": "event.parameters.PROFILE_USER_NAME"
+            },
+            "user_username": {
+                "alternate_values": [
+                    "event.parameters.DEVICE_USER",
+                    "actor.email"
+                ],
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "event.parameters.PROFILE_USER_NAME",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "chrome-(BROWSER_EXTENSION_INSTALL_TYPE|EXTENSION_REQUEST_TYPE|CHROME_WEB_STORE_TYPE)-.*",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - chrome - extensions",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "Endpoint"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "3ecc8ca7-0d9f-44d7-9566-d7f4332b0537"
     },
     "3f2bd88a-69b4-11ea-bc55-0242ac130003": {
         "commit_message": "Redundancy remediation: AWS CloudTrail device/srcDevice mappings (#5985)",
@@ -33394,8 +33836,8 @@
         "uid": "4059c1da-4644-510b-931e-7ee949d1918b"
     },
     "409d74ba-3084-4a5b-a840-50e3bd428867": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "device_ip": {
                 "value": "event.UserIp"
@@ -34633,8 +35075,8 @@
         "uid": "42b9be76-5dbc-4d18-97aa-6a51b188bfa5"
     },
     "42e0132f-9f5b-4cf0-9c77-cb59ecfe25c9": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -38771,6 +39213,134 @@
         ],
         "source": "jask",
         "uid": "4c8ea1ca-e39b-4cba-8892-e6a503bda7b0"
+    },
+    "4c9169d4-acf8-42ea-aa67-ec6039f076f5": {
+        "commit_message": "TLAB-2907: Add LiteLLM mappers and vendor/product (#6075)",
+        "commit_origin_hash": "cdb238005012742b0b8051f5a3667a3b958ac246",
+        "field_mappings": {
+            "accountId": {
+                "alternate_values": [
+                    "metadata.user_api_key_org_id"
+                ],
+                "value": "metadata.user_api_key_team_id"
+            },
+            "action": {
+                "value": "call_type"
+            },
+            "application": {
+                "value": "custom_llm_provider"
+            },
+            "cause": {
+                "value": "error_information.error_class"
+            },
+            "dstDevice_hostname": {
+                "value": "api_base_host"
+            },
+            "errorCode": {
+                "value": "error_information.error_code"
+            },
+            "errorText": {
+                "alternate_values": [
+                    "error_str"
+                ],
+                "value": "error_information.error_message"
+            },
+            "http_url": {
+                "value": "metadata.user_api_key_request_route"
+            },
+            "http_userAgent": {
+                "alternate_values": [
+                    "metadata.user_agent"
+                ],
+                "value": "user_agent"
+            },
+            "normalizedAction": {
+                "value": "access",
+                "value_type": "constant"
+            },
+            "normalizedResource": {
+                "value": "service",
+                "value_type": "constant"
+            },
+            "resource": {
+                "alternate_values": [
+                    "model",
+                    "api_base_model"
+                ],
+                "value": "model_group"
+            },
+            "resourceType": {
+                "value": "model",
+                "value_type": "constant"
+            },
+            "sessionId": {
+                "alternate_values": [
+                    "metadata.requester_metadata.user_id.session_id",
+                    "claude_code_session_id"
+                ],
+                "value": "session_id"
+            },
+            "sourceUid": {
+                "value": "litellm_call_id"
+            },
+            "srcDevice_ip": {
+                "alternate_values": [
+                    "metadata.requester_ip_address"
+                ],
+                "value": "requester_ip_address"
+            },
+            "srcDevice_uniqueId": {
+                "value": "metadata.requester_metadata.user_id.device_id"
+            },
+            "success": {
+                "lookup": {
+                    "failure": "false",
+                    "success": "true"
+                },
+                "value": "status",
+                "value_type": "lookup"
+            },
+            "user_accessId": {
+                "value": "metadata.user_api_key_hash"
+            },
+            "user_email": {
+                "value": "metadata.user_api_key_user_email"
+            },
+            "user_userId": {
+                "alternate_values": [
+                    "end_user"
+                ],
+                "value": "metadata.user_api_key_user_id"
+            },
+            "user_username": {
+                "alternate_values": [
+                    "metadata.user_api_key_user_id",
+                    "end_user",
+                    "metadata.user_api_key_alias"
+                ],
+                "value": "metadata.user_api_key_user_email"
+            }
+        },
+        "file_path": "mappings_schemav3/LiteLLM.yaml",
+        "input": {
+            "event_id_pattern": "^a?(completion|text_completion|embedding|responses|anthropic_messages|image_generation|image_edit|transcription|speech|moderation|rerank|generate_content(_stream)?|ocr|search|video_generation)$",
+            "log_format": "JSON",
+            "product": "LiteLLM",
+            "vendor": "LiteLLM"
+        },
+        "name": "LiteLLM - LLM Inference Requests",
+        "output": {
+            "product_guid": "e0b3063f-f1ab-46ae-b6d3-7ea63203d942",
+            "record_type": "Audit"
+        },
+        "skipped_values": [
+            "null",
+            "",
+            "litellm-internal-health-check",
+            "default_user_id"
+        ],
+        "source": "jask",
+        "uid": "4c9169d4-acf8-42ea-aa67-ec6039f076f5"
     },
     "4d0d8b01-a9b7-43b1-a4c0-f20204bcb489": {
         "commit_message": "TLAB-2576 Claude Activity Log Mappings and Rules (#5978)",
@@ -45795,6 +46365,77 @@
         "source": "jask",
         "uid": "589ba074-03f8-49e1-91f2-812e8037f02c"
     },
+    "58ece900-66ae-43d4-9276-f9b176668105": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "value": "events.name"
+            },
+            "application": {
+                "value": "id.applicationName"
+            },
+            "description": {
+                "value": "events.type"
+            },
+            "resource": {
+                "value": "event.parameters.PRODUCTS_REQUESTED"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_ip": {
+                "value": "ipAddress"
+            },
+            "targetUser_email": {
+                "value": "event.parameters.USER_EMAIL"
+            },
+            "targetUser_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "event.parameters.USER_EMAIL",
+                "value_type": "split"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "value": "actor.email"
+            },
+            "user_userId": {
+                "value": "actor.profileId"
+            },
+            "user_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "actor.email",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "takeout-.*",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - takeout",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "AuditResourceAccess"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "58ece900-66ae-43d4-9276-f9b176668105"
+    },
     "592fd1db-91d1-4305-a1f9-fe8e2c7457bf": {
         "commit_message": "Redundancy remediation: AWS CloudTrail device/srcDevice mappings (#5985)",
         "commit_origin_hash": "65fd6a31cc73975312ee70c8db9c328a9089158c",
@@ -46534,8 +47175,8 @@
         "uid": "5a914e06-8972-11ea-bc55-0242ac130003"
     },
     "5ac00bf7-2a94-4c2f-a56a-da56c2fd0f3c": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "description": {
                 "value": "cat"
@@ -50496,8 +51137,8 @@
         "uid": "63a04962-c107-4fe4-9e41-b0de9fa4c850"
     },
     "63b7ea52-b7af-4e28-9ab1-9b5b03e114f2": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "application": {
                 "alternate_values": [
@@ -50819,6 +51460,86 @@
         ],
         "source": "jask",
         "uid": "6411d15f-13c6-41eb-88a9-e565563943e6"
+    },
+    "6414808c-807d-40e4-bda2-cc54a608317a": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "value": "events.name"
+            },
+            "application": {
+                "value": "id.applicationName"
+            },
+            "changeTarget": {
+                "lookup": {
+                    "2sv_change": "2-step verification",
+                    "titanium_change": "Advanced Protection"
+                },
+                "value": "events.type",
+                "value_type": "lookup"
+            },
+            "changeType": {
+                "value": "events.name"
+            },
+            "description": {
+                "value": "events.type"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "2sv_disable": "disable",
+                    "2sv_enroll": "enable",
+                    "titanium_enroll": "enable",
+                    "titanium_unenroll": "disable"
+                },
+                "value": "events.name",
+                "value_type": "lookup"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_ip": {
+                "value": "ipAddress"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "value": "actor.email"
+            },
+            "user_userId": {
+                "value": "actor.profileId"
+            },
+            "user_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "actor.email",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "login-(2sv_change|titanium_change)-.*",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - login - 2sv_change/titanium_change",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "AuditChange"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "6414808c-807d-40e4-bda2-cc54a608317a"
     },
     "6425b13a-0242-4dba-ab72-002747e1aa05": {
         "commit_message": "TLAB-2578: add device_hostname map to EVID 3 for sysmon linux (#5964)",
@@ -51982,8 +52703,8 @@
         "uid": "6807aa3d-bd9f-4715-b9ba-4851f8f881d6"
     },
     "685259c2-dbb1-434c-8172-6dd9d253ef6d": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -53887,8 +54608,8 @@
         "uid": "6b027e35-6ea1-42df-abce-a5696db220c9"
     },
     "6b8a3219-575f-4b34-b38b-751e75d26988": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "description": {
                 "value": "event.Description"
@@ -54403,8 +55124,8 @@
         "uid": "6c428a4c-9e3b-494a-8ac1-efa1ae7eebf1"
     },
     "6c494243-337c-482e-9989-48584733fbd9": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -55600,8 +56321,8 @@
         "uid": "703f7d62-a28f-4f57-8df7-684d6af19a1c"
     },
     "7043aa13-df3d-46fd-b76a-dd702f703782": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "description": {
                 "value": "cat"
@@ -59679,8 +60400,8 @@
         "uid": "78922a8d-e50c-4f4c-9129-bfdb70ba6d6d"
     },
     "78f96701-dc6b-4685-9cae-dc77aa6377dc": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -61135,6 +61856,92 @@
         ],
         "source": "jask",
         "uid": "7b3663a8-0137-41ad-bb01-c4d713aafca0"
+    },
+    "7b9e0014-ca5a-466f-8bff-7e42d7740243": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "value": "events.name"
+            },
+            "application": {
+                "value": "id.applicationName"
+            },
+            "description": {
+                "value": "events.type"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "allow_credential_validation_request": "allow",
+                    "allow_token_impersonation": "allow",
+                    "allow_token_request": "allow"
+                },
+                "value": "events.name",
+                "value_type": "lookup"
+            },
+            "resource": {
+                "value": "event.parameters.scopes_requested"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_ip": {
+                "value": "ipAddress"
+            },
+            "srcDevice_uniqueId": {
+                "value": "event.parameters.device_id"
+            },
+            "success": {
+                "lookup": {
+                    "allow_credential_validation_request": "true",
+                    "allow_token_impersonation": "true",
+                    "allow_token_request": "true"
+                },
+                "value": "events.name",
+                "value_type": "lookup"
+            },
+            "targetUser_email": {
+                "value": "event.parameters.service_account"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "value": "actor.email"
+            },
+            "user_userId": {
+                "value": "actor.profileId"
+            },
+            "user_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "actor.email",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "access_evaluation-.*",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - access_evaluation",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "Authentication"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "7b9e0014-ca5a-466f-8bff-7e42d7740243"
     },
     "7bhd6371-1e3c-45a7-7135-5b5e7eb5250f": {
         "commit_message": "TRIDENT-14087 Src update for auth rules",
@@ -65285,6 +66092,92 @@
         "source": "jask",
         "uid": "84bd145c-ec9a-47e0-b685-95e1d3e386c9"
     },
+    "8544d2ea-9e84-46c4-838c-dab6fb1e0a0d": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "value": "events.name"
+            },
+            "application": {
+                "alternate_values": [
+                    "id.applicationName"
+                ],
+                "value": "event.parameters.ldap_audit_application_name"
+            },
+            "description": {
+                "alternate_values": [
+                    "events.type"
+                ],
+                "value": "event.parameters.result_code"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "bind_failure": "logon",
+                    "bind_success": "logon",
+                    "unbind": "logoff"
+                },
+                "value": "events.name",
+                "value_type": "lookup"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_ip": {
+                "value": "ipAddress"
+            },
+            "success": {
+                "lookup": {
+                    "bind_failure": "false",
+                    "bind_success": "true",
+                    "unbind": "true"
+                },
+                "value": "events.name",
+                "value_type": "lookup"
+            },
+            "targetUser_username": {
+                "value": "event.parameters.name"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "value": "actor.email"
+            },
+            "user_userId": {
+                "value": "actor.profileId"
+            },
+            "user_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "actor.email",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "ldap-ldap_operation-(bind_success|bind_failure|unbind)",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - ldap",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "Authentication"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "8544d2ea-9e84-46c4-838c-dab6fb1e0a0d"
+    },
     "858ed416-e708-4525-9153-e4a3bd3d6c44": {
         "commit_message": "TLAB-2362 updated mapper for check point syslog (#5893)",
         "commit_origin_hash": "893481a7db43055517ce03d4b957bcc26b8cd6da",
@@ -66628,6 +67521,175 @@
         ],
         "source": "jask",
         "uid": "88383f45-4b56-45e4-b0da-03be50c845e7"
+    },
+    "883a943d-c8ec-4b13-9167-e165d1476dd5": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "alternate_values": [
+                    "events.name"
+                ],
+                "value": "event.parameters.EVENT_RESULT"
+            },
+            "application": {
+                "value": "id.applicationName"
+            },
+            "description": {
+                "alternate_values": [
+                    "events.name"
+                ],
+                "value": "event.parameters.EVENT_REASON"
+            },
+            "file_basename": {
+                "value": "event.parameters.CONTENT_NAME"
+            },
+            "file_hash_sha256": {
+                "value": "event.parameters.CONTENT_HASH"
+            },
+            "file_mimeType": {
+                "value": "event.parameters.CONTENT_TYPE"
+            },
+            "file_size": {
+                "value": "event.parameters.CONTENT_SIZE"
+            },
+            "http_url": {
+                "alternate_values": [
+                    "event.parameters.TAB_URL"
+                ],
+                "value": "event.parameters.URL"
+            },
+            "http_userAgent": {
+                "value": "event.parameters.USER_AGENT"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "ALLOWED": "allow",
+                    "BLOCKED": "deny",
+                    "BYPASSED": "bypass",
+                    "CANCELLED_BY_USER": "abort"
+                },
+                "value": "event.parameters.EVENT_RESULT",
+                "value_type": "lookup"
+            },
+            "normalizedSeverity": {
+                "alternate_values": [
+                    "event.parameters.URL_RISK_LEVEL"
+                ],
+                "default_value": "0",
+                "lookup": {
+                    "CONTENT_RISK_LEVEL_HIGH": "6",
+                    "CONTENT_RISK_LEVEL_LOW": "2",
+                    "CONTENT_RISK_LEVEL_MEDIUM": "4",
+                    "URL_RISK_LEVEL_HIGH": "6",
+                    "URL_RISK_LEVEL_LOW": "2",
+                    "URL_RISK_LEVEL_MEDIUM": "4"
+                },
+                "value": "event.parameters.CONTENT_RISK_LEVEL",
+                "value_type": "lookup"
+            },
+            "severity": {
+                "alternate_values": [
+                    "event.parameters.URL_RISK_LEVEL"
+                ],
+                "value": "event.parameters.CONTENT_RISK_LEVEL"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_hostname": {
+                "value": "event.parameters.DEVICE_NAME"
+            },
+            "srcDevice_ip": {
+                "alternate_values": [
+                    "ipAddress"
+                ],
+                "value": "event.parameters.LOCAL_IP"
+            },
+            "srcDevice_osName": {
+                "value": "event.parameters.DEVICE_PLATFORM"
+            },
+            "srcDevice_uniqueId": {
+                "alternate_values": [
+                    "event.parameters.DEVICE_ID"
+                ],
+                "value": "event.parameters.DIRECTORY_DEVICE_ID"
+            },
+            "threat_category": {
+                "value": "event.parameters.MALWARE_CATEGORY"
+            },
+            "threat_identifier": {
+                "alternate_values": [
+                    "event.parameters.URL"
+                ],
+                "value": "event.parameters.CONTENT_HASH"
+            },
+            "threat_name": {
+                "alternate_values": [
+                    "events.name"
+                ],
+                "value": "event.parameters.MALWARE_FAMILY"
+            },
+            "threat_ruleType": {
+                "lookup": {
+                    "DLP_EVENT": "data_protection",
+                    "MALWARE_TRANSFER": "malware",
+                    "PASSWORD_BREACH": "identity",
+                    "PASSWORD_REUSE": "identity",
+                    "SENSITIVE_DATA_TRANSFER": "data_protection",
+                    "SUSPICIOUS_URL": "network",
+                    "UNSAFE_SITE_VISIT": "network"
+                },
+                "value": "events.name",
+                "value_type": "lookup"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "alternate_values": [
+                    "event.parameters.DEVICE_USER",
+                    "actor.email"
+                ],
+                "value": "event.parameters.PROFILE_USER_NAME"
+            },
+            "user_userId": {
+                "value": "actor.profileId"
+            },
+            "user_username": {
+                "alternate_values": [
+                    "event.parameters.DEVICE_USER",
+                    "actor.email"
+                ],
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "event.parameters.PROFILE_USER_NAME",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "chrome-(MALWARE_TRANSFER_TYPE|SENSITIVE_DATA_TRANSFER_TYPE|UNSAFE_SITE_VISIT_TYPE|SUSPICIOUS_URL_TYPE|PASSWORD_BREACH_TYPE|SAFE_BROWSING_PASSWORD_ALERT|DLP_EVENTS_TYPE|CONTENT_UNSCANNED_TYPE|URL_FILTERING_INTERSTITIAL_TYPE|CONTENT_TRANSFER_TYPE)-.*",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - chrome - Safe Browsing threats",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "Notification"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "883a943d-c8ec-4b13-9167-e165d1476dd5"
     },
     "88466900-6cf8-4497-812e-a5ed70343885": {
         "commit_message": "TLAB-2716 added srcDevice_ip mapping for Microsoft Office 365 Teams E\u2026 (#6021)",
@@ -68661,8 +69723,8 @@
         "uid": "8c80d8b8-7879-42cc-99ed-44ee11c1bcff"
     },
     "8cd5ce67-c75c-4935-bc03-c626fe50eaf7": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "action": {
                 "value": "event.OperationName"
@@ -68835,8 +69897,8 @@
         "uid": "8d3f540b-66d6-4af3-8f5f-7fa4c533efad"
     },
     "8d7d5aec-35cf-4e8f-8dc4-596ffc2ade2e": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -70376,8 +71438,8 @@
         "uid": "9053850d-19a9-42c8-a099-03d9725a5396"
     },
     "905c4356-b039-4516-ad4b-d8bc7b00ff5e": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -70954,6 +72016,86 @@
         ],
         "source": "jask",
         "uid": "911005b2-a055-42df-a3fa-f327745905a1"
+    },
+    "913ba920-56dc-47a3-98e1-b02d277fe018": {
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
+        "field_mappings": {
+            "accountId": {
+                "value": "metadata.customerIDString"
+            },
+            "action": {
+                "value": "event.Action"
+            },
+            "application": {
+                "value": "event.Category"
+            },
+            "changeTarget": {
+                "value": "event.Extensions.composite_id"
+            },
+            "changeType": {
+                "value": "event.Action"
+            },
+            "description": {
+                "value": "event.Extensions.message"
+            },
+            "device_ip": {
+                "value": "event.ActorIP"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "detection_update": "change"
+                },
+                "value": "event.Action",
+                "value_type": "lookup"
+            },
+            "sourceUid": {
+                "alternate_values": [
+                    "event.Extensions.trace_id"
+                ],
+                "value": "event.TraceID"
+            },
+            "success": {
+                "case_insensitive": true,
+                "lookup": {
+                    "failure": "false",
+                    "false": "false",
+                    "success": "true",
+                    "true": "true"
+                },
+                "value": "event.Extensions.success",
+                "value_type": "lookup"
+            },
+            "timestamp": {
+                "format": "epoch_ms",
+                "value": "metadata.eventCreationTime",
+                "value_type": "time"
+            },
+            "user_accessId": {
+                "value": "event.Extensions.APIClientID"
+            },
+            "user_userId": {
+                "value": "event.ActorID"
+            }
+        },
+        "file_path": "mappings_schemav3/crowdstrike.yaml",
+        "input": {
+            "event_id_pattern": "(?i)AuditLogV3Event-detections-.*",
+            "log_format": "JSON",
+            "product": "Falcon Endpoint Protection",
+            "vendor": "CrowdStrike"
+        },
+        "name": "CrowdStrike Falcon - AuditLogV3Event - Detections",
+        "output": {
+            "product_guid": "840c72e0-4e47-41e7-9b93-31f55d12f07d",
+            "record_type": "AuditChange"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "913ba920-56dc-47a3-98e1-b02d277fe018"
     },
     "915b12a0-69b0-11ea-bc55-0242ac130003": {
         "commit_message": "Redundancy remediation: AWS CloudTrail device/srcDevice mappings (#5985)",
@@ -73763,8 +74905,8 @@
         "uid": "949e6e12-ddd6-49e5-bdbe-cc63e1c9c5ed"
     },
     "94F238FF-AC1F-45CD-B6D2-9BAC76EB9717": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "application": {
                 "value": "deviceProcessName"
@@ -75201,8 +76343,8 @@
         "uid": "97d61ef4-9995-4b9c-952b-02fdf518270a"
     },
     "9838834f-32cd-4570-9068-581cff63faa7": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -77158,6 +78300,75 @@
         "source": "jask",
         "uid": "9c0d1e2f-3a4b-5c6d-7e8f-9a0b1c2d3e4f"
     },
+    "9c368eb5-ec9c-4d50-bb8d-ed62bb6966c5": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "value": "events.name"
+            },
+            "application": {
+                "value": "id.applicationName"
+            },
+            "description": {
+                "alternate_values": [
+                    "events.type"
+                ],
+                "value": "event.parameters.sensitive_action_name"
+            },
+            "logonType": {
+                "value": "event.parameters.login_type"
+            },
+            "normalizedAction": {
+                "value": "deny",
+                "value_type": "constant"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_ip": {
+                "value": "ipAddress"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "value": "actor.email"
+            },
+            "user_userId": {
+                "value": "actor.profileId"
+            },
+            "user_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "actor.email",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "login-login-risky_sensitive_action_blocked",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - login - risky_sensitive_action_blocked",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "Audit"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "9c368eb5-ec9c-4d50-bb8d-ed62bb6966c5"
+    },
     "9c735264-612b-42e3-9685-fc47b0cf72ab": {
         "commit_message": "TLAB-1983: updated the mapper",
         "commit_origin_hash": "abdb1258b577e5d451efc4c57e3551c70c1617db",
@@ -77696,8 +78907,8 @@
         "uid": "9de3071e-b827-4fa4-a361-8dd34e9e26ed"
     },
     "9de58711-cc79-48f0-922e-daff37be4b4c": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -78124,8 +79335,8 @@
         "uid": "9ef3bac6-a7ca-4cf1-add9-a7f9b832001c"
     },
     "9f297923-0d52-4455-85ad-25706ef1b3df": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -78947,8 +80158,8 @@
         "uid": "C58BDBCA-F07D-4832-BEB2-FFA79727370F"
     },
     "D6ED923F-2647-4094-92E1-CCF66B3C0048": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "application": {
                 "value": "deviceProcessName"
@@ -79585,8 +80796,8 @@
         "uid": "a0388783-0a9b-4473-ba83-d9c8b2013170"
     },
     "a09cb576-bab2-4b0d-a9c9-7a7c46c48870": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "description": {
                 "alternate_values": [
@@ -80024,8 +81235,8 @@
         "uid": "a1097784-4fb2-4a6f-9338-7e1064a58005"
     },
     "a112519f-d29c-47cb-924e-a79c5207107b": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -80465,8 +81676,8 @@
         "uid": "a19223a3-568d-422c-94ec-c10b3c0fa112"
     },
     "a1c34f6a-62e0-45fc-80c8-7c8cbc97edb1": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "application": {
                 "value": "deviceProcessName"
@@ -80555,8 +81766,8 @@
         "uid": "a1eeb6c8-feec-4593-9cae-7858b56e12b7"
     },
     "a20fdb3d-2294-43b0-b10c-18fc9921b1d1": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "commandLine": {
                 "value": "event.CommandLine"
@@ -82645,6 +83856,89 @@
         "source": "jask",
         "uid": "a555bb99-f419-4c52-980a-17c32e411c05"
     },
+    "a5c1eeb9-dfe4-4527-b63b-0b5a8b55cd77": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "value": "events.name"
+            },
+            "application": {
+                "value": "id.applicationName"
+            },
+            "changeTarget": {
+                "alternate_values": [
+                    "event.parameters.matter_id"
+                ],
+                "value": "event.parameters.resource_name"
+            },
+            "changeType": {
+                "value": "events.name"
+            },
+            "description": {
+                "alternate_values": [
+                    "events.type"
+                ],
+                "value": "event.parameters.additional_details"
+            },
+            "resource": {
+                "value": "event.parameters.matter_id"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_ip": {
+                "value": "ipAddress"
+            },
+            "targetUser_email": {
+                "value": "event.parameters.target_user"
+            },
+            "targetUser_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "event.parameters.target_user",
+                "value_type": "split"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "value": "actor.email"
+            },
+            "user_userId": {
+                "value": "actor.profileId"
+            },
+            "user_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "actor.email",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "vault-.*",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - vault",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "AuditChange"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "a5c1eeb9-dfe4-4527-b63b-0b5a8b55cd77"
+    },
     "a5c692ba-49e1-4cd6-810c-f0ccd3174c75": {
         "commit_message": "TLAB-2842 Expanded coverage for Linux OS Syslog  (#6065)",
         "commit_origin_hash": "e87f91b58a27f5a28281258d56bee5a299db27a9",
@@ -83452,8 +84746,8 @@
         "uid": "a803e7b9-a0b0-41ba-9f9a-ee2003b4cc3d"
     },
     "a810cf50-7779-4555-b724-a10a92043c34": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -83616,6 +84910,102 @@
         ],
         "source": "jask",
         "uid": "a82454bc-1ed8-471d-9e8c-973d7cbbb5c9"
+    },
+    "a834000b-b3dc-4553-aa23-f1a7e5492407": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "value": "events.name"
+            },
+            "application": {
+                "value": "id.applicationName"
+            },
+            "authProvider": {
+                "value": "event.parameters.FEDERATED_ORIGIN"
+            },
+            "description": {
+                "value": "events.type"
+            },
+            "http_url": {
+                "value": "event.parameters.URL"
+            },
+            "http_userAgent": {
+                "value": "event.parameters.USER_AGENT"
+            },
+            "logonType": {
+                "lookup": {
+                    "true": "federated"
+                },
+                "value": "event.parameters.IS_FEDERATED",
+                "value_type": "lookup"
+            },
+            "normalizedAction": {
+                "value": "logon",
+                "value_type": "constant"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_hostname": {
+                "value": "event.parameters.DEVICE_NAME"
+            },
+            "srcDevice_ip": {
+                "alternate_values": [
+                    "ipAddress"
+                ],
+                "value": "event.parameters.LOCAL_IP"
+            },
+            "srcDevice_osName": {
+                "value": "event.parameters.DEVICE_PLATFORM"
+            },
+            "srcDevice_uniqueId": {
+                "value": "event.parameters.DIRECTORY_DEVICE_ID"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "alternate_values": [
+                    "event.parameters.DEVICE_USER",
+                    "actor.email"
+                ],
+                "value": "event.parameters.PROFILE_USER_NAME"
+            },
+            "user_username": {
+                "alternate_values": [
+                    "event.parameters.PROFILE_USER_NAME",
+                    "actor.email"
+                ],
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "event.parameters.LOGIN_USER_NAME",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "chrome-LOGIN_EVENT_TYPE-.*",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - chrome - browser login",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "Authentication"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "a834000b-b3dc-4553-aa23-f1a7e5492407"
     },
     "a84135de-c023-485f-a54b-06c34cb798d9": {
         "commit_message": "TLAB-2576 Claude Activity Log Mappings and Rules (#5978)",
@@ -83988,8 +85378,8 @@
         "uid": "aa0263c9-a102-492c-b614-67d9aaf98ac1"
     },
     "aa5386ab-8afd-4778-971d-88426f6c4099": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "application": {
                 "value": "event.ServiceName"
@@ -86519,8 +87909,8 @@
         "uid": "b15b5c52-5fb2-4d1e-b7be-d56901ad65b6"
     },
     "b1695ef8-be84-482d-8284-989b05693f0e": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -87447,8 +88837,8 @@
         "uid": "b2de8aea-eaf5-44af-a730-d1e24cd017a9"
     },
     "b2f5958-9e00-4e4c-bc8c-de811ddb883b": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "commandLine": {
                 "value": "event.CommandLine"
@@ -87699,8 +89089,8 @@
         "uid": "b36d4f61-53bf-4bc7-908c-ac3db33fdb1f"
     },
     "b394c25a-e797-47d8-817e-adc2da98ab34": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -88845,8 +90235,8 @@
         "uid": "b58475cc-681c-479e-ae94-656eaafd333c"
     },
     "b593dc79-fab8-4a4d-82a9-3539980e98c1": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "accountId": {
                 "value": "event.CustomerId"
@@ -92894,8 +94284,8 @@
         "uid": "c088e78a-ff9d-45c5-87c2-fd48f6248b9d"
     },
     "c0c6268a-28f8-4ae7-987a-4112b3b1d8f7": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "application": {
                 "value": "ServiceName"
@@ -93467,8 +94857,8 @@
         "uid": "c1f966d9-4a30-4e67-a5ba-9630545f757f"
     },
     "c26eb2a4-4b11-45a2-b3cf-173c1a12f5ab": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "application": {
                 "value": "deviceProcessName"
@@ -96006,8 +97396,8 @@
         "uid": "c7ff617d-1bb8-4759-8b10-816e30a5dc32"
     },
     "c864a0ae-6517-4dfd-b7df-e514ea607252": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -96157,8 +97547,8 @@
         "uid": "c88beda0-8b77-4e88-a53d-aec7b46435d0"
     },
     "c8a79801-48cc-4edd-879a-c2354ac8ab7b": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -97760,6 +99150,107 @@
         ],
         "source": "jask",
         "uid": "cc658a93-1225-44ff-b6fc-95acd14a7861"
+    },
+    "cc82a20a-51a5-4f2a-8e72-62298f83623f": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "value": "events.name"
+            },
+            "application": {
+                "value": "id.applicationName"
+            },
+            "description": {
+                "alternate_values": [
+                    "events.type"
+                ],
+                "value": "event.parameters.LOGIN_FAILURE_REASON"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "CHROMEOS_AFFILIATED_LOCK_SUCCESS": "lock",
+                    "CHROMEOS_AFFILIATED_UNLOCK_FAILURE": "logon",
+                    "CHROMEOS_AFFILIATED_UNLOCK_SUCCESS": "logon",
+                    "CHROME_OS_LOGIN_EVENT": "logon",
+                    "CHROME_OS_LOGIN_FAILURE_EVENT": "logon",
+                    "CHROME_OS_LOGOUT_EVENT": "logoff"
+                },
+                "value": "events.name",
+                "value_type": "lookup"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_hostname": {
+                "value": "event.parameters.DEVICE_NAME"
+            },
+            "srcDevice_ip": {
+                "alternate_values": [
+                    "ipAddress"
+                ],
+                "value": "event.parameters.LOCAL_IP"
+            },
+            "srcDevice_osName": {
+                "value": "event.parameters.DEVICE_PLATFORM"
+            },
+            "srcDevice_uniqueId": {
+                "value": "event.parameters.DIRECTORY_DEVICE_ID"
+            },
+            "success": {
+                "lookup": {
+                    "CHROMEOS_AFFILIATED_LOCK_SUCCESS": "true",
+                    "CHROMEOS_AFFILIATED_UNLOCK_FAILURE": "false",
+                    "CHROMEOS_AFFILIATED_UNLOCK_SUCCESS": "true",
+                    "CHROME_OS_LOGIN_EVENT": "true",
+                    "CHROME_OS_LOGIN_FAILURE_EVENT": "false",
+                    "CHROME_OS_LOGOUT_EVENT": "true"
+                },
+                "value": "events.name",
+                "value_type": "lookup"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "alternate_values": [
+                    "actor.email"
+                ],
+                "value": "event.parameters.DEVICE_USER"
+            },
+            "user_username": {
+                "alternate_values": [
+                    "actor.email"
+                ],
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "event.parameters.DEVICE_USER",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "chrome-(CHROME_OS_LOGIN_LOGOUT_TYPE|CHROMEOS_LOCK_UNLOCK_TYPE)-.*",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - chrome - ChromeOS login/logout/lock",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "Authentication"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "cc82a20a-51a5-4f2a-8e72-62298f83623f"
     },
     "cca91bd6-c001-4bcb-bb98-2f15ece96bcc": {
         "commit_message": "TLAB-2661 Migrate Mappers for Network passthrough (#6019)",
@@ -101432,8 +102923,8 @@
         "uid": "d4c5da9c-c753-4c91-b749-c98a0ac24c53"
     },
     "d4d12cbf-66cd-4e9b-a42a-d0bc7c3a26b3": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "description": {
                 "value": "event.IncidentDescription"
@@ -102353,6 +103844,98 @@
         "source": "jask",
         "uid": "d6d47d9b-ca45-4dc2-89bf-a9f7c99f42ba"
     },
+    "d761e786-d398-441a-ac94-114ac001241b": {
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
+        "field_mappings": {
+            "accountId": {
+                "value": "metadata.customerIDString"
+            },
+            "action": {
+                "value": "event.Action"
+            },
+            "application": {
+                "value": "event.Category"
+            },
+            "changeTarget": {
+                "value": "event.Extensions.name"
+            },
+            "description": {
+                "value": "event.Extensions.message"
+            },
+            "device_ip": {
+                "value": "event.ActorIP"
+            },
+            "http_method": {
+                "value": "event.Extensions.request_method"
+            },
+            "http_response_statusCode": {
+                "value": "event.Extensions.status_code"
+            },
+            "http_url": {
+                "value": "event.Extensions.request_path"
+            },
+            "http_userAgent": {
+                "value": "event.Extensions.user_agent"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "entities_updated": "change",
+                    "parser_upgraded": "change",
+                    "streamStarted": "start",
+                    "streamStopped": "stop"
+                },
+                "value": "event.Action",
+                "value_type": "lookup"
+            },
+            "sourceUid": {
+                "alternate_values": [
+                    "event.Extensions.trace_id"
+                ],
+                "value": "event.TraceID"
+            },
+            "success": {
+                "case_insensitive": true,
+                "lookup": {
+                    "failure": "false",
+                    "false": "false",
+                    "success": "true",
+                    "true": "true"
+                },
+                "value": "event.Extensions.success",
+                "value_type": "lookup"
+            },
+            "timestamp": {
+                "format": "epoch_ms",
+                "value": "metadata.eventCreationTime",
+                "value_type": "time"
+            },
+            "user_accessId": {
+                "value": "event.Extensions.APIClientID"
+            },
+            "user_userId": {
+                "value": "event.ActorID"
+            }
+        },
+        "file_path": "mappings_schemav3/crowdstrike.yaml",
+        "input": {
+            "event_id_pattern": "(?i)AuditLogV3Event(?!-(CrowdStrike Authentication|CrowdStrike API Client|detections)-).*",
+            "log_format": "JSON",
+            "product": "Falcon Endpoint Protection",
+            "vendor": "CrowdStrike"
+        },
+        "name": "CrowdStrike Falcon - AuditLogV3Event - Catch All",
+        "output": {
+            "product_guid": "840c72e0-4e47-41e7-9b93-31f55d12f07d",
+            "record_type": "Audit"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "d761e786-d398-441a-ac94-114ac001241b"
+    },
     "d76fff10-f948-43ce-a51a-31a99ddd09d0": {
         "commit_message": "TLAB-2661 Migrate Mappers for Network passthrough (#6019)",
         "commit_origin_hash": "4a3118f377550c6d360b378a3b903d407f5c2767",
@@ -103182,6 +104765,118 @@
         "source": "jask",
         "uid": "d93355b5-c344-4a30-93e8-ada0b12090c1"
     },
+    "d938ba5f-8c93-4166-9fe6-7f2b69068ff7": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "alternate_values": [
+                    "type"
+                ],
+                "value": "events.name"
+            },
+            "application": {
+                "alternate_values": [
+                    "source"
+                ],
+                "value": "id.applicationName"
+            },
+            "description": {
+                "alternate_values": [
+                    "data.@type"
+                ],
+                "value": "events.type"
+            },
+            "normalizedSeverity": {
+                "default_value": "0",
+                "lookup": {
+                    "HIGH": "6",
+                    "LOW": "2",
+                    "MEDIUM": "4"
+                },
+                "value": "metadata.severity",
+                "value_type": "lookup"
+            },
+            "sourceUid": {
+                "alternate_values": [
+                    "alertId"
+                ],
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_hostname": {
+                "value": "event.parameters.DEVICE_NAME"
+            },
+            "srcDevice_ip": {
+                "value": "ipAddress"
+            },
+            "srcDevice_osName": {
+                "value": "event.parameters.DEVICE_PLATFORM"
+            },
+            "srcDevice_uniqueId": {
+                "alternate_values": [
+                    "event.parameters.DEVICE_ID"
+                ],
+                "value": "event.parameters.DIRECTORY_DEVICE_ID"
+            },
+            "targetUser_email": {
+                "value": "data.email"
+            },
+            "targetUser_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "data.email",
+                "value_type": "split"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "alternate_values": [
+                    "event.parameters.DEVICE_USER",
+                    "event.parameters.PROFILE_USER_NAME",
+                    "data.actorEmail"
+                ],
+                "value": "actor.email"
+            },
+            "user_userId": {
+                "value": "actor.profileId"
+            },
+            "user_username": {
+                "alternate_values": [
+                    "event.parameters.DEVICE_USER",
+                    "event.parameters.PROFILE_USER_NAME",
+                    "data.actorEmail"
+                ],
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "actor.email",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "_default_",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - Catch All",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "Audit"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "d938ba5f-8c93-4166-9fe6-7f2b69068ff7"
+    },
     "d990cdeb-7915-4019-8e5d-2e98e679d86c": {
         "commit_message": "Merge pull request #5223 from jasklabs/TLAB-919-First-Seen-DNS-Request-for-High-Entropy-Domain",
         "commit_origin_hash": "f9f0087909e757baa68e9fb0e669363ec1d3a193",
@@ -103435,8 +105130,8 @@
         "uid": "d9e77665-bbd0-4042-92f1-654601df98b7"
     },
     "d9fc58c2-6de7-46ff-a80f-9e717858e734": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -108520,6 +110215,88 @@
         "source": "jask",
         "uid": "e407808f-9ddb-4a02-856d-33ba781213f4"
     },
+    "e40b126c-f6ed-4122-bc29-dbabb0f4f9ef": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "value": "events.name"
+            },
+            "application": {
+                "alternate_values": [
+                    "id.applicationName"
+                ],
+                "value": "event.parameters.CAA_APPLICATION"
+            },
+            "description": {
+                "value": "events.type"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "ACCESS_DENY_EVENT": "deny"
+                },
+                "value": "events.name",
+                "value_type": "lookup"
+            },
+            "resource": {
+                "value": "event.parameters.CAA_APPLICATION"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_ip": {
+                "value": "ipAddress"
+            },
+            "srcDevice_uniqueId": {
+                "value": "event.parameters.CAA_DEVICE_ID"
+            },
+            "success": {
+                "lookup": {
+                    "ACCESS_DENY_EVENT": "false"
+                },
+                "value": "events.name",
+                "value_type": "lookup"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "value": "actor.email"
+            },
+            "user_userId": {
+                "value": "actor.profileId"
+            },
+            "user_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "actor.email",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "context_aware_access-.*",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - context_aware_access",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "Authentication"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "e40b126c-f6ed-4122-bc29-dbabb0f4f9ef"
+    },
     "e4159ea5-4e24-4fae-ae41-a3f35f8b97f9": {
         "commit_message": "TLAB-2571: ensure normalizedAction and normalizedResource fields populated in Linux/Windows Sysmon parsers (#5953)",
         "commit_origin_hash": "093990e5f19609a4c1dd4cc1c8b374fc11ddba92",
@@ -111725,8 +113502,8 @@
         "uid": "ebdfc811-612b-48ed-ab66-abc2ca8b9c89"
     },
     "ebe12b29-1f36-435a-b9bb-95bef42c4af2": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "description": {
                 "value": "message"
@@ -111858,8 +113635,8 @@
         "uid": "ebf71fee-dfb0-4c9e-908c-59938fccf201"
     },
     "ec2dad63-0416-40fd-b91f-c1006be4045b": {
-        "commit_message": "TLAB-2062:updated vendor name from gsuit to google workspace (#5884)",
-        "commit_origin_hash": "f151e65ea1e1c08bf4109e0030129ac553ccfe8a",
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
         "field_mappings": {
             "action": {
                 "alternate_values": [
@@ -113306,6 +115083,82 @@
         "source": "jask",
         "uid": "ef75d78a-0113-4855-a5c7-cf7075f13da7"
     },
+    "efddf8c3-2150-492d-9f89-da83e387a80b": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "value": "events.name"
+            },
+            "application": {
+                "value": "id.applicationName"
+            },
+            "changeTarget": {
+                "value": "event.parameters.APPLICATION_NAME_OF_TARGET_DATA"
+            },
+            "changeType": {
+                "value": "events.name"
+            },
+            "description": {
+                "alternate_values": [
+                    "events.type"
+                ],
+                "value": "event.parameters.JUSTIFICATION"
+            },
+            "normalizedAction": {
+                "lookup": {
+                    "SENSITIVE_AUDIT_EVENTS_HIDDEN": "change",
+                    "SENSITIVE_AUDIT_EVENTS_UNHIDDEN": "change"
+                },
+                "value": "events.name",
+                "value_type": "lookup"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_ip": {
+                "value": "ipAddress"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "value": "actor.email"
+            },
+            "user_userId": {
+                "value": "actor.profileId"
+            },
+            "user_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "actor.email",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "admin_data_action-AUDIT_LOGGING-SENSITIVE_AUDIT_EVENTS_(HIDDEN|UNHIDDEN)",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - admin_data_action",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "AuditChange"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "efddf8c3-2150-492d-9f89-da83e387a80b"
+    },
     "efe701f8-0515-48b7-a45d-8abf46cce9a3": {
         "commit_message": "TLAB-2576 Claude Activity Log Mappings and Rules (#5978)",
         "commit_origin_hash": "7dcf4af3a82fa7cee50d6a375e66ee8e597fa5ef",
@@ -114113,6 +115966,86 @@
         "source": "jask",
         "uid": "f1ea6ca2-ca75-492e-a18f-51aa3a94c783"
     },
+    "f1ec4c38-43b9-4da2-b435-92d173402476": {
+        "commit_message": "TLAB-2830 Google Workspace Activities C2C mappers (#6073)",
+        "commit_origin_hash": "bd237b3bc1f90a956f4d61259e261ddcb7611fa5",
+        "field_mappings": {
+            "action": {
+                "value": "events.name"
+            },
+            "application": {
+                "alternate_values": [
+                    "id.applicationName"
+                ],
+                "value": "event.parameters.ldap_audit_application_name"
+            },
+            "description": {
+                "alternate_values": [
+                    "events.type"
+                ],
+                "value": "event.parameters.result_code"
+            },
+            "normalizedAction": {
+                "value": "access",
+                "value_type": "constant"
+            },
+            "resource": {
+                "value": "event.parameters.base_object"
+            },
+            "sourceUid": {
+                "value": "id.uniqueQualifier"
+            },
+            "srcDevice_ip": {
+                "value": "ipAddress"
+            },
+            "success": {
+                "lookup": {
+                    "search_failed": "false",
+                    "search_success": "true"
+                },
+                "value": "events.name",
+                "value_type": "lookup"
+            },
+            "timestamp": {
+                "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+                "value": "id.time",
+                "value_type": "time"
+            },
+            "user_authDomain": {
+                "value": "ownerDomain"
+            },
+            "user_email": {
+                "value": "actor.email"
+            },
+            "user_userId": {
+                "value": "actor.profileId"
+            },
+            "user_username": {
+                "split_delimiter": "@",
+                "split_index": 0,
+                "value": "actor.email",
+                "value_type": "split"
+            }
+        },
+        "file_path": "mappings_schemav3/gsuite_v2.yaml",
+        "input": {
+            "event_id_pattern": "ldap-ldap_operation-(search_success|search_failed)",
+            "log_format": "JSON",
+            "product": "Google Workspace",
+            "vendor": "Google"
+        },
+        "name": "Google Workspace - ldap - search",
+        "output": {
+            "product_guid": "e73cd65a-7a4b-4ce9-9d73-e5d9c824c214",
+            "record_type": "AuditResourceAccess"
+        },
+        "skipped_values": [
+            ",",
+            "-"
+        ],
+        "source": "jask",
+        "uid": "f1ec4c38-43b9-4da2-b435-92d173402476"
+    },
     "f1f18593-3ac5-497e-abae-14e3252b1c46": {
         "commit_message": "TLAB-2824 Add Citrix NetScaler EVENT, APPFW, and ROUTING mappers (#6042)",
         "commit_origin_hash": "fb41787966a9fa163ab71b63ae1a7801a30065e8",
@@ -114633,8 +116566,8 @@
         "uid": "f3c88519-7172-480d-9311-8a82b1c47a93"
     },
     "f418724b-a188-4848-80e6-1a46b6c2c98a": {
-        "commit_message": "TLAB-2912 Fall back to event.Description for CrowdStrike IdpDetectionSummaryEvent (CNC) (#6070)",
-        "commit_origin_hash": "f0a4e932d37d1b73942258cf07b865b69081b1ed",
+        "commit_message": "TLAB-2909 Support Additional CS log eventid format/types (#6072)",
+        "commit_origin_hash": "5b641ec4b6bab08b7a442a9dd44498128c4b7d56",
         "field_mappings": {
             "accountId": {
                 "value": "cid"

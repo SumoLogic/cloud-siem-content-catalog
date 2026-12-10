@@ -180,6 +180,7 @@ Below is a full list of Cloud SIEM products.
 |[Linux](../vendors/e5727c72-15dd-4cc8-ab4e-0b65ff196f10.md)|[Linux OS Syslog](0e20c932-d992-4bd4-b276-c15119ca5c0b.md)|
 |[Linux](../vendors/e5727c72-15dd-4cc8-ab4e-0b65ff196f10.md)|[Sysmon for Linux](b238758d-ade8-41d2-b32d-c99159e9fd74.md)|
 |[Linux](../vendors/e5727c72-15dd-4cc8-ab4e-0b65ff196f10.md)|[Systemd Journal](5be5af82-c248-4c4c-a485-0571025f242c.md)|
+|[LiteLLM](../vendors/01c04e68-7dfc-4e4e-a511-e1fdb98805c0.md)|[LiteLLM](e0b3063f-f1ab-46ae-b6d3-7ea63203d942.md)|
 |[Malwarebytes](../vendors/2e08dea2-4048-4f0f-9af8-aa85881151ad.md)|[Malwarebytes Endpoint Protection](e611250c-6b5f-4b40-b84b-329a1d5b391c.md)|
 |[ManageEngine](../vendors/e6417fdd-1aa1-436e-a659-38d71e51599f.md)|[adauditplus](7205db83-88e8-4074-8288-136a6c493d69.md)|
 |[McAfee](../vendors/20dec895-f649-4959-9717-104fb68bb5b4.md)|[Avecto Defendpoint](ab132988-0bde-486e-92fa-e1d0304667a7.md)|
